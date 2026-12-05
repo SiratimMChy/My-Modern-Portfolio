@@ -1,6 +1,12 @@
 import { motion } from 'framer-motion'
-import { SiNextdotjs, SiExpress } from 'react-icons/si'
+import { SiNextdotjs, SiExpress, SiPostgresql } from 'react-icons/si'
 import { getTechConfig } from '../../../lib/techConfig'
+
+const REACT_ICONS = {
+  nextjs: SiNextdotjs,
+  express: SiExpress,
+  postgresql: SiPostgresql,
+}
 
 export default function ProjectDetailTech({ tech, itemVariants }) {
   return (
@@ -12,6 +18,7 @@ export default function ProjectDetailTech({ tech, itemVariants }) {
       <div className="flex flex-wrap gap-3">
         {tech.map((t, index) => {
           const techConfig = getTechConfig(t)
+          const ReactIcon = REACT_ICONS[techConfig.icon]
           return (
             <motion.span
               key={index}
@@ -21,11 +28,7 @@ export default function ProjectDetailTech({ tech, itemVariants }) {
             >
               <div className="flex items-center justify-center">
                 {techConfig.iconType === 'react-icon' ? (
-                  techConfig.icon === 'nextjs' ? (
-                    <SiNextdotjs className={`${techConfig.color} text-base`} />
-                  ) : techConfig.icon === 'express' ? (
-                    <SiExpress className={`${techConfig.color} text-base`} />
-                  ) : null
+                  ReactIcon ? <ReactIcon className={`${techConfig.color} text-base`} /> : null
                 ) : (
                   <i className={`bx ${techConfig.icon} ${techConfig.color} text-base`}></i>
                 )}

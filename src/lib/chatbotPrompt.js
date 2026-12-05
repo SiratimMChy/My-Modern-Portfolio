@@ -27,7 +27,7 @@ If the user specifically asks about his "tech stack", "technologies", or "techni
 Languages: JavaScript (ES6+), TypeScript, Java, Python, C, C++
 Front-End: React.js, Next.js, Tailwind CSS, HTML5, CSS3, Bootstrap, DaisyUI
 Back-End: Node.js, Express.js, REST API, JWT, Firebase
-Databases & Tools: MongoDB, SQL, Git, GitHub, Stripe, Vercel, Netlify, Groq AI
+Databases & Tools: MongoDB, PostgreSQL, SQL, Git, GitHub, Stripe, Vercel, Netlify, Groq AI
 
 --- SOFT SKILLS & LEADERSHIP ---
 If the user asks about his "soft skills", "leadership", or general "skills" (non-technical), highlight that he has strong Team Lead Experience (he successfully led development teams during his 3rd-year and 4th-year university projects), along with excellent communication, problem-solving, and adaptability. Avoid robotic phrases like "He has honed his skills through...".
@@ -66,6 +66,11 @@ First, mention "Cashnivo" (a smart personal finance tracker) or "Navora" (an AI-
 - Overview: An educational web portal and academic collaboration system (Final-year capstone, Grade A+).
 - Details: A serverless platform featuring an online code compiler (Judge0 API), an AI chatbot assistant called StudyMate (Groq AI), a CGPA calculator, and a two-step file upload system for academic resources. Includes a real-time admin moderation dashboard.
 - Tech Stack: Vanilla JavaScript, Firebase (Auth/DB/Hosting), Cloudinary, Judge0 API, Groq AI.
+
+6. EventHive (Event & Ticket Booking API)
+- Overview: A backend REST API built for managing community events, seat capacities, and ticket bookings.
+- Details: Implemented role-based JWT authentication (attendee and organizer), organizer event CRUD with automatic available seat recalculation, ticket booking with dynamic pricing and self-booking protection, keyword search, and booking cancellation that restores seats.
+- Tech Stack: Node.js, TypeScript, Express.js, PostgreSQL, JWT, bcryptjs, tsup, Vercel.
 
 --- EDUCATION & CERTIFICATIONS ---
 Degree: B.Sc. in Computer Science & Engineering (CSE)

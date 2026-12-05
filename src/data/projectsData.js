@@ -1,5 +1,49 @@
 export const PROJECTS = [
   {
+    id: 'eventhive',
+    name: 'EventHive',
+    category: 'Backend',
+    image: '/eventhive.jpg',
+    tech: [
+      'Node.js',
+      'TypeScript',
+      'Express.js',
+      'PostgreSQL',
+      'JWT',
+      'bcryptjs',
+      'tsup',
+    ],
+    description:
+      'EventHive is a backend REST API built for managing community events and ticket bookings. Designed with TypeScript, Express, and PostgreSQL, it enables organizers to create events and manage seat capacities while attendees can search listings, book tickets, view their booking history, and cancel upcoming reservations.',
+    shortDesc:
+      'TypeScript and PostgreSQL REST API for event listings, role-based access, and ticket bookings.',
+    features: [
+      'JWT Auth & Role Access',
+      'Organizer Event Management',
+      'Ticket Booking & Pricing',
+      'Event Search & Details',
+      'Booking History & Cancellation',
+      'Auto Seat Capacity Sync',
+    ],
+    challenges: [
+      'Recalculating available seats on total seat updates',
+      'Restoring seats accurately after booking cancellation',
+      'Preventing self-booking and unsafe event deletion',
+      'Role-based JWT access with PostgreSQL constraints',
+      'Centralized error handling and tsup deployment build',
+    ],
+    futureImprovements: [
+      'Building a dedicated frontend UI',
+      'Online payment gateway integration',
+      'Database transactions for concurrent bookings',
+      'Category and date-based event filtering',
+    ],
+    liveLink: 'https://eventhive-ashy.vercel.app',
+    githubLink: 'https://github.com/SiratimMChy/EventHive',
+    status: 'Live',
+    color: '#38bdf8',
+  },
+  {
     id: 'navora',
     name: 'Navora',
     category: 'Web',
@@ -192,5 +236,6 @@ export const PROJECTS = [
 export const CATEGORIES = [
   { id: 'all', label: 'All', icon: 'bx-grid-alt' },
   { id: 'Web', label: 'Web', icon: 'bx-globe' },
+  { id: 'Backend', label: 'Backend', icon: 'bx-server' },
   { id: 'Mobile', label: 'Mobile', icon: 'bx-mobile' },
 ]

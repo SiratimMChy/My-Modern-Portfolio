@@ -27,7 +27,11 @@ export const getTechConfig = (tech) => {
     'React Router': { icon: 'bx-sitemap', iconType: 'boxicon', color: 'text-red-500', hex: '#CA4245', bg: 'bg-red-50 dark:bg-red-900/20', border: 'border-red-200 dark:border-red-800' },
     'Framer Motion': { icon: 'bx-play-circle', iconType: 'boxicon', color: 'text-pink-500', hex: '#0055FF', bg: 'bg-pink-50 dark:bg-pink-900/20', border: 'border-pink-200 dark:border-pink-800' },
     'GSAP': { icon: 'bx-play-circle', iconType: 'boxicon', color: 'text-green-500', hex: '#88CE02', bg: 'bg-green-50 dark:bg-green-900/20', border: 'border-green-200 dark:border-green-800' },
-    'Express.js': { icon: 'express', iconType: 'react-icon', color: 'text-gray-600', hex: '', bg: 'bg-gray-50 dark:bg-gray-900/20', border: 'border-gray-200 dark:border-gray-800' }
+    'Express.js': { icon: 'express', iconType: 'react-icon', color: 'text-gray-600', hex: '', bg: 'bg-gray-50 dark:bg-gray-900/20', border: 'border-gray-200 dark:border-gray-800' },
+    'PostgreSQL': { icon: 'postgresql', iconType: 'react-icon', color: 'text-sky-600 dark:text-sky-400', hex: '#336791', bg: 'bg-sky-50 dark:bg-sky-900/20', border: 'border-sky-200 dark:border-sky-800' },
+    'JWT': { icon: 'bx-key', iconType: 'boxicon', color: 'text-purple-600 dark:text-purple-400', hex: '#d63aff', bg: 'bg-purple-50 dark:bg-purple-900/20', border: 'border-purple-200 dark:border-purple-800' },
+    'bcryptjs': { icon: 'bx-shield-quarter', iconType: 'boxicon', color: 'text-emerald-600 dark:text-emerald-400', hex: '#10b981', bg: 'bg-emerald-50 dark:bg-emerald-900/20', border: 'border-emerald-200 dark:border-emerald-800' },
+    'tsup': { icon: 'bx-package', iconType: 'boxicon', color: 'text-amber-600 dark:text-amber-400', hex: '#f59e0b', bg: 'bg-amber-50 dark:bg-amber-900/20', border: 'border-amber-200 dark:border-amber-800' }
   }
   return configs[tech] || { icon: 'bx-code', iconType: 'boxicon', color: 'text-gray-500', hex: '', bg: 'bg-gray-50 dark:bg-gray-900/20', border: 'border-gray-200 dark:border-gray-800' }
 }

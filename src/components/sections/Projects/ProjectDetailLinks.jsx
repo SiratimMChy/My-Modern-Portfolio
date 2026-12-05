@@ -18,7 +18,7 @@ export default function ProjectDetailLinks({ project, setShowSourceModal, itemVa
             whileTap={{ scale: 0.98 }}
           >
             <i className="bx bx-link-external text-lg mr-2"></i>
-            View Live Project
+            {project.category === 'Backend' ? 'View Live API' : 'View Live Project'}
           </motion.button>
         </Button>
       )}

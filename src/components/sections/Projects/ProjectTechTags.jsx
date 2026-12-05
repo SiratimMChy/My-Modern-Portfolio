@@ -1,7 +1,13 @@
 import { motion } from 'framer-motion'
-import { SiNextdotjs, SiExpress } from 'react-icons/si'
+import { SiNextdotjs, SiExpress, SiPostgresql } from 'react-icons/si'
 
 import { getTechConfig } from '../../../lib/techConfig'
+
+const REACT_ICONS = {
+  nextjs: SiNextdotjs,
+  express: SiExpress,
+  postgresql: SiPostgresql,
+}
 
 export default function ProjectTechTags({ tech }) {
   if (!tech || tech.length === 0) return null;
@@ -12,6 +18,7 @@ export default function ProjectTechTags({ tech }) {
         const config = getTechConfig(t)
         const icon = config.icon
         const color = config.hex
+        const ReactIcon = REACT_ICONS[icon]
 
         return (
           <motion.span
@@ -23,24 +30,17 @@ export default function ProjectTechTags({ tech }) {
             transition={{ duration: 0.3, delay: index * 0.05 }}
             whileHover={{ scale: 1.05, y: -2, transition: { duration: 0.2 } }}
           >
-            {icon === 'nextjs' && (
-              <SiNextdotjs
+            {ReactIcon ? (
+              <ReactIcon
                 className="flex-shrink-0 text-xs"
                 style={color ? { color } : {}}
               />
-            )}
-            {icon === 'express' && (
-              <SiExpress
-                className="flex-shrink-0 text-xs"
-                style={color ? { color } : {}}
-              />
-            )}
-            {icon && icon !== 'nextjs' && icon !== 'express' && (
+            ) : icon ? (
               <i
                 className={`bx ${icon} text-xs flex-shrink-0`}
                 style={color ? { color } : {}}
               />
-            )}
+            ) : null}
             <span className="leading-none">{t}</span>
           </motion.span>
         )

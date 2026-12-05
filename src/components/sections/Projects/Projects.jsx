@@ -83,7 +83,7 @@ export default function Projects() {
                   variant={filter === cat.id ? 'default' : 'ghost'}
                   size="sm"
                   onClick={() => setFilter(cat.id)}
-                  className={`gap-1 text-[11px] sm:text-xs h-8 sm:h-8 w-full sm:w-24 rounded-md ${filter === cat.id ? 'bg-gradient-to-r from-sky-500 to-indigo-500 text-white hover:from-sky-400 hover:to-indigo-400 border-0' : 'text-slate-500 dark:text-slate-400'}`}
+                  className={`gap-1 px-2 sm:px-3 text-[11px] sm:text-xs h-8 sm:h-8 w-full sm:w-24 rounded-md ${filter === cat.id ? 'bg-gradient-to-r from-sky-500 to-indigo-500 text-white hover:from-sky-400 hover:to-indigo-400 border-0' : 'text-slate-500 dark:text-slate-400'}`}
                 >
                   <i className={`bx ${cat.icon} text-xs`} />
                   {cat.label}

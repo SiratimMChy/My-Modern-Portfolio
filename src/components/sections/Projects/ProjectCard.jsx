@@ -124,11 +124,11 @@ export default function ProjectCard({ project, onClick }) {
                       onClick={(e) => e.stopPropagation()}
                       onKeyDown={handleLinkKeyDown}
                     >
-                      <i className="mr-1 text-xs bx bx-link-external" /> Live Demo
+                      <i className="mr-1 text-xs bx bx-link-external" /> {project.category === 'Backend' ? 'Live API' : 'Live Demo'}
                     </a>
                   ) : (
                     <>
-                      <i className="mr-1 text-xs bx bx-link-external" /> Live Demo
+                      <i className="mr-1 text-xs bx bx-link-external" /> {project.category === 'Backend' ? 'Live API' : 'Live Demo'}
                     </>
                   )}
                 </Button>

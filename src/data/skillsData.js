@@ -42,8 +42,9 @@ export const CATEGORIES = [
     icon: 'bx-data',
     color: '#fb923c',
     skills: [
-      { name: 'MongoDB', icon: 'bxl-mongodb',    color: '#47a248' },
-      { name: 'SQL',     icon: 'bx-data',        color: '#336791' },
+      { name: 'MongoDB',    icon: 'bxl-mongodb',    color: '#47a248' },
+      { name: 'PostgreSQL', icon: 'postgresql',     color: '#336791', reactIcon: true },
+      { name: 'SQL',        icon: 'bx-data',        color: '#336791' },
       { name: 'Git',     icon: 'bxl-git',        color: '#f05032' },
       { name: 'GitHub',  icon: 'bxl-github',     color: '#d1d5db' },
       { name: 'Stripe',  icon: 'bx-credit-card', color: '#635bff' },
