@@ -1,7 +1,12 @@
 import { motion } from 'framer-motion'
-import { SiPostgresql } from 'react-icons/si'
+import { SiPostgresql, SiPostman } from 'react-icons/si'
 import { Card, CardHeader, CardTitle, CardContent } from '../../ui/card'
 import { Badge } from '../../ui/badge'
+
+const REACT_SKILL_ICONS = {
+  postgresql: SiPostgresql,
+  postman: SiPostman,
+}
 
 const cardVariants = {
   hidden: { opacity: 0, y: 30 },
@@ -138,6 +143,8 @@ export default function SkillCategoryCard({ cat }) {
                     }
                     const isLightColor = !!iconClass;
                     
+                    const ReactIcon = skill.reactIcon ? REACT_SKILL_ICONS[skill.icon] : null
+
                     return skill.svg ? (
                       <svg viewBox="0 0 180 180" className={`w-5 h-5 relative z-10 ${iconClass}`} fill="currentColor" style={iconStyle}>
                         <mask id={`m${cat.title.replace(/ /g, "")}${si}`} maskUnits="userSpaceOnUse">
@@ -147,8 +154,8 @@ export default function SkillCategoryCard({ cat }) {
                         </mask>
                         <circle cx="90" cy="90" r="90" fill={isLightColor ? "currentColor" : skill.color} mask={`url(#m${cat.title.replace(/ /g, "")}${si})`} />
                       </svg>
-                    ) : skill.reactIcon && skill.icon === 'postgresql' ? (
-                      <SiPostgresql className={`w-5 h-5 relative z-10 ${iconClass}`} style={iconStyle} />
+                    ) : ReactIcon ? (
+                      <ReactIcon className={`w-5 h-5 relative z-10 ${iconClass}`} style={iconStyle} />
                     ) : (
                       <i className={`bx ${skill.icon} text-xl relative z-10 ${iconClass}`} style={iconStyle} />
                     );
