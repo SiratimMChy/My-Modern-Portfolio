@@ -23,7 +23,7 @@ const TECH = [
   { icon: 'bxl-mongodb',    label: 'MongoDB', color: '#34d399' },
   { icon: 'bxl-javascript', label: 'JS',      color: '#facc15' },
   { icon: 'bxl-typescript', label: 'TS',      color: '#60a5fa' },
-  { icon: 'bxl-android',    label: 'Android', color: '#a3e635' },
+  { icon: 'bxl-postgresql', label: 'PostgreSQL', color: '#38bdf8' },
 ]
 
 export default function HeroImage() {

@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 import { Button } from '../../ui/button'
 import { ModernButton } from '../../ui/modern-button'
 
-const ROLES = ['Full Stack Developer', 'MERN Stack Developer', 'Android Developer (Java)', 'AI/ML Enthusiast']
+const ROLES = ['Full Stack Developer', 'MERN Stack Developer', 'SQA Enthusiast', 'AI/ML Enthusiast']
 
 const SOCIALS = [
   { icon: 'bxl-linkedin', href: 'https://www.linkedin.com/in/siratim-mustakim-chowdhury', label: 'LinkedIn' },
@@ -66,10 +66,10 @@ export default function HeroContent() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.6 }}
       >
-        Full Stack Web Developer specializing in the{' '}
-        <span className="text-slate-700 dark:text-slate-300 font-medium">MERN stack</span>, with additional experience in{' '}
-        <span className="text-slate-700 dark:text-slate-300 font-medium">Android development (Java)</span>.
-        As a Computer Science graduate, I enjoy building scalable, secure, and user-friendly applications that solve real-world problems.
+        Full Stack Developer skilled in the{' '}
+        <span className="text-slate-700 dark:text-slate-300 font-medium">MERN stack, TypeScript, PostgreSQL, and Java</span>, as well as an{' '}
+        <span className="text-slate-700 dark:text-slate-300 font-medium">AI/ML and SQA Enthusiast</span>.
+        As a Computer Science graduate, I build scalable, secure, and AI-powered user-friendly applications that solve real-world problems.
       </motion.p>
 
       <motion.div
@@ -79,7 +79,7 @@ export default function HeroContent() {
         transition={{ delay: 0.7 }}
       >
         <ModernButton variant="gradient" className="group relative overflow-hidden" asChild>
-          <a href="#contact"className="gap-2">
+          <a href="#contact" className="gap-2">
             <span className="absolute inset-0 translate-x-[-110%] group-hover:translate-x-[110%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-[-20deg]" />
             <i className="bx bx-send text-base relative z-10 group-hover:translate-x-0.5 transition-transform duration-200" />
             <span className="relative z-10 gap-2 flex items-center">Get In Touch</span>
