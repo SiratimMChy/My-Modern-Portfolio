@@ -161,7 +161,7 @@ export default function Skills() {
           {...fade(0.2)}
         >
           <ModernButton variant="gradient" className="group relative overflow-hidden" asChild>
-            <a href="#contact">
+            <a href="#contact" className="gap-2">
               <span className="absolute inset-0 translate-x-[-110%] group-hover:translate-x-[110%] transition-transform duration-700
                 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-[-20deg]" />
               <i className="bx bx-chat text-base relative z-10" />

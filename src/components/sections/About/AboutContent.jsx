@@ -2,9 +2,9 @@ import { motion } from 'framer-motion'
 import { ModernButton } from '../../ui/modern-button'
 
 const HIGHLIGHTS = [
-  { icon: 'bx-code-alt', label: 'Full Stack', desc: 'MERN Stack', color: '#38bdf8' },
-  { icon: 'bxl-android', label: 'Android', desc: 'Java Development', color: '#a3e635' },
-  { icon: 'bx-shield-alt-2', label: 'Secure APIs', desc: 'JWT & Firebase', color: '#818cf8' },
+  { icon: 'bx-code-alt', label: 'Full Stack', desc: 'MERN & Next.js', color: '#38bdf8' },
+  { icon: 'bx-check-shield', label: 'SQA & Testing', desc: 'Manual & API QA', color: '#a3e635' },
+  { icon: 'bx-shield-alt-2', label: 'Backend & DB', desc: 'PostgreSQL & JWT', color: '#818cf8' },
   { icon: 'bx-devices', label: 'Responsive', desc: 'UI/UX Design', color: '#f472b6' },
 ]
 
@@ -26,37 +26,38 @@ export default function AboutContent() {
   return (
     <div className="space-y-7 text-center lg:text-left order-1 lg:order-2">
       <motion.h3 className="text-xl sm:text-2xl font-extrabold text-slate-800 dark:text-slate-200" {...fade(0.1)}>
-        Full Stack & Android Developer
+        Full Stack Developer
       </motion.h3>
 
       <motion.div className="space-y-4 text-slate-700 dark:text-slate-300 font-medium text-sm leading-[1.9] text-justify tracking-tight" {...fade(0.2)}>
         <p>
           I recently graduated with a B.Sc. in Computer Science and Engineering from{' '}
-          <span className="text-slate-900 dark:text-white font-bold">Leading University, Sylhet</span>. I have a strong foundation in{' '}
-          <span className="text-slate-900 dark:text-white font-bold">JavaScript and Java</span>, 
-          specializing in the{' '}
-          <span className="text-slate-900 dark:text-white font-bold">MERN stack</span>, 
-          Next.js, Android, and Firebase.
+          <span className="text-slate-900 dark:text-white font-bold">Leading University, Sylhet</span>, focusing on scalable, secure, and user-friendly applications. I have a strong foundation in{' '}
+          <span className="text-slate-900 dark:text-white font-bold">JavaScript, TypeScript, and Java</span>, specializing in the{' '}
+          <span className="text-slate-900 dark:text-white font-bold">MERN stack</span>, Next.js, PostgreSQL, SQL, and REST APIs.
         </p>
         <p>
-          During university, I led development teams for my major academic projects. For my third-year Android development project, I built a Java-based women's safety app called{' '}
-          <span className="text-sky-600 dark:text-sky-400 font-bold">She</span>. 
-          For my fourth-year web development project, I created a collaborative platform called{' '}
-          <span className="text-violet-600 dark:text-violet-400 font-bold">ClassMate</span>. 
-          I earned an A+ grade for both, and my work on ClassMate earned me strong personal and team recommendations from my supervisor. Professionally, I recently worked as a Web Developer at{' '}
+          During university, I led development teams for major projects like{' '}
+          <span className="text-sky-600 dark:text-sky-400 font-bold">She</span>, a Java-based women's safety Android app with real-time SOS tracking, and{' '}
+          <span className="text-violet-600 dark:text-violet-400 font-bold">ClassMate</span>, a collaborative academic platform. Both earned A+ grades, and ClassMate earned strong recommendations from my supervisor. Professionally, I worked as a Web Developer at{' '}
           <span className="text-sky-600 dark:text-sky-400 font-bold">Javed Paribahan</span>{' '}
-          to digitize their billing process. I have also built several full-stack projects, including{' '}
+          to digitize manual billing operations through a web application. I have also built several full-stack and backend projects, including{' '}
           <span className="text-violet-600 dark:text-violet-400 font-bold">Cashnivo</span>, a personal finance tracker with a smart AI advisor;{' '}
-          <span className="text-sky-600 dark:text-sky-400 font-bold">Navora</span>, an AI-powered travel guide; and{' '}
-          <span className="text-violet-600 dark:text-violet-400 font-bold">Hemovia</span>, a comprehensive blood donation platform. Through these experiences, I learned how to integrate AI features, handle databases securely, manage teams, and build reliable applications.
+          <span className="text-sky-600 dark:text-sky-400 font-bold">Navora</span>, a travel booking platform with AI recommendations and Stripe payments;{' '}
+          <span className="text-violet-600 dark:text-violet-400 font-bold">Hemovia</span>, a blood donation platform; and{' '}
+          <span className="text-sky-600 dark:text-sky-400 font-bold">EventHive</span>, a PostgreSQL event booking API with JWT and role-based access. Alongside development, I practice{' '}
+          <span className="text-slate-900 dark:text-white font-bold">Manual and API Testing</span>{' '}
+          to strengthen validation and application reliability.
         </p>
         <p>
-          Outside of web development, I actively solve problems on platforms like{' '}
+          Outside of development, I sharpen my problem-solving skills on{' '}
           <span className="text-sky-600 dark:text-sky-400 font-bold">HackerRank</span>,{' '}
-          <span className="text-violet-600 dark:text-violet-400 font-bold">Codeforces</span>,{' '}
-          <span className="text-indigo-600 dark:text-indigo-400 font-bold">CodeChef</span>, and{' '}
-          <span className="text-cyan-600 dark:text-cyan-400 font-bold">LeetCode</span>{' '}
-          because I always want to make my problem-solving skills sharper and better. Right now, I'm looking for a great team where I can apply my full-stack expertise and problem-solving skills to build scalable solutions, drive innovation, and grow alongside experienced developers.
+          <span className="text-violet-600 dark:text-violet-400 font-bold">Codeforces</span> (Pupil, 1202),{' '}
+          <span className="text-indigo-600 dark:text-indigo-400 font-bold">CodeChef</span> (2 Star, 1446), and{' '}
+          <span className="text-cyan-600 dark:text-cyan-400 font-bold">LeetCode</span>, while expanding my skills in{' '}
+          <span className="text-slate-900 dark:text-white font-bold">AI/ML and SQA</span>. Currently, I am looking for{' '}
+          <span className="text-slate-900 dark:text-white font-bold">Junior Developer, Internship, or entry-level SQA</span>{' '}
+          opportunities to build reliable, scalable solutions alongside an experienced team.
         </p>
       </motion.div>
 
@@ -99,7 +100,7 @@ export default function AboutContent() {
 
       <motion.div className="flex flex-wrap gap-3 justify-center lg:justify-start" {...fade(0.45)}>
         <ModernButton variant="gradient" className="group relative overflow-hidden" asChild>
-          <a href="#contact">
+          <a href="#contact" className="gap-2">
             <span className="absolute inset-0 translate-x-[-110%] group-hover:translate-x-[110%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-[-20deg]" />
             <i className="bx bx-send text-base relative z-10" />
             <span className="relative z-10 gap-2 flex items-center">Let's Connect</span>

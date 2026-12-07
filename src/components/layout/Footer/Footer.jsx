@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Button } from '../../ui/button';
 import FooterLinks from './FooterLinks';
 import FooterSocials from './FooterSocials';
+import BrandLogo from '../../ui/BrandLogo';
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -47,15 +48,12 @@ export default function Footer() {
         >
           <motion.a 
             href="#home"
-            className="flex items-center justify-center"
+            aria-label="Back to top"
+            className="group flex items-center justify-center"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.98 }}
           >
-            <img 
-              src="/logo.png" 
-              alt="SMC Logo" 
-              className="h-[60px] sm:h-[75px] w-auto object-contain rounded-md"
-            />
+            <BrandLogo size="lg" />
           </motion.a>
         </motion.div>
 

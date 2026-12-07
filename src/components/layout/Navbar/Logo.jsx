@@ -1,14 +1,11 @@
 import React, { forwardRef } from 'react';
+import BrandLogo from '../../ui/BrandLogo';
 
 const Logo = forwardRef((props, ref) => {
   return (
-    <div ref={ref} className="flex-shrink-0 -ml-2 lg:-ml-4">
-      <a href="#" className="flex items-center">
-        <img
-          src="/logo.png"
-          alt="SMC Logo"
-          className="h-10 lg:h-12 w-auto object-contain scale-125 origin-left drop-shadow-md"
-        />
+    <div ref={ref} className="flex-shrink-0">
+      <a href="#" aria-label="SMC Home" className="group inline-flex items-center">
+        <BrandLogo size="sm" />
       </a>
     </div>
   );

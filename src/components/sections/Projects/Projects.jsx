@@ -116,14 +116,12 @@ export default function Projects() {
               style={{
                 '--swiper-pagination-color': '#38bdf8',
                 '--swiper-navigation-color': '#38bdf8',
-                '--swiper-navigation-size': '36px',
-                '--swiper-navigation-sides-offset': '16px',
-                '--swiper-navigation-top-offset': '128px',
+                '--swiper-navigation-size': '14px',
               }}
-              className="projects-swiper px-2 pt-6 pb-6 [&_.swiper-wrapper]:items-stretch [&_.swiper-pagination]:!relative [&_.swiper-pagination]:!mt-6 sm:[&_.swiper-pagination]:!mt-8"
+              className="px-2 pt-6 pb-6 [&_.swiper-wrapper]:!items-stretch [&_.swiper-slide]:!h-auto [&_.swiper-slide]:!flex [&_.swiper-pagination]:!relative [&_.swiper-pagination]:!mt-6 sm:[&_.swiper-pagination]:!mt-8 [&_.swiper-button-next]:!right-2.5 [&_.swiper-button-prev]:!left-2.5"
             >
               {filtered.map((project) => (
-                <SwiperSlide key={project.id} className="h-auto flex">
+                <SwiperSlide key={project.id} className="!h-auto !flex">
                   <ProjectCard project={project} onClick={setSelected} />
                 </SwiperSlide>
               ))}

@@ -50,8 +50,8 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
       { y: 0, opacity: 1, duration: 1, ease: 'power2.out' }
     )
       .fromTo(logoRef.current,
-        { scale: 0, rotation: -180 },
-        { scale: 1, rotation: 0, duration: 0.8, ease: 'back.out(1.7)' },
+        { opacity: 0, x: -14, scale: 0.94 },
+        { opacity: 1, x: 0, scale: 1, duration: 0.7, ease: 'power3.out' },
         '-=0.5'
       )
       .fromTo(menuRef.current.children,

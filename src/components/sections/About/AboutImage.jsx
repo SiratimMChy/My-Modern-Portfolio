@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion'
 
 const HIGHLIGHTS = [
-  { icon: 'bx-code-alt', label: 'Full Stack', desc: 'MERN Stack', color: '#38bdf8' },
-  { icon: 'bxl-android', label: 'Android', desc: 'Java Development', color: '#a3e635' },
-  { icon: 'bx-shield-alt-2', label: 'Secure APIs', desc: 'JWT & Firebase', color: '#818cf8' },
+  { icon: 'bx-code-alt', label: 'Full Stack', desc: 'MERN & Next.js', color: '#38bdf8' },
+  { icon: 'bx-check-shield', label: 'SQA & Testing', desc: 'Manual & API QA', color: '#a3e635' },
+  { icon: 'bx-shield-alt-2', label: 'Backend & DB', desc: 'PostgreSQL & JWT', color: '#818cf8' },
   { icon: 'bx-devices', label: 'Responsive', desc: 'UI/UX Design', color: '#f472b6' },
 ]
 

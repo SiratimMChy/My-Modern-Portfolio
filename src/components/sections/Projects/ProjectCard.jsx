@@ -26,10 +26,10 @@ export default function ProjectCard({ project, onClick }) {
 
   return (
     <motion.div
-      className="h-full w-full group/card"
+      className="w-full flex flex-1 group/card"
       whileHover={{ y: -4, transition: { duration: 0.2 } }}
     >
-      <Card className="group h-full w-full relative rounded-xl overflow-hidden bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 flex flex-col transition-colors hover:border-slate-300 dark:hover:border-slate-700">
+      <Card className="group w-full flex-1 relative rounded-xl overflow-hidden bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 flex flex-col transition-colors hover:border-slate-300 dark:hover:border-slate-700">
         <div className="relative flex-shrink-0 overflow-hidden h-52 w-full bg-[#EBE8E0] dark:bg-slate-900">
           <img
             src={project.image}
@@ -46,7 +46,7 @@ export default function ProjectCard({ project, onClick }) {
           </div>
         </div>
 
-        <CardContent className="flex flex-col flex-1 p-5">
+        <CardContent className="flex flex-col flex-1 px-6 py-5">
           <div className="mb-3">
             <div className="flex items-start justify-between gap-2">
               <h3 className="text-sm font-black leading-tight text-slate-900 dark:text-white">

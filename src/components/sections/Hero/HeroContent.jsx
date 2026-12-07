@@ -79,7 +79,7 @@ export default function HeroContent() {
         transition={{ delay: 0.7 }}
       >
         <ModernButton variant="gradient" className="group relative overflow-hidden" asChild>
-          <a href="#contact">
+          <a href="#contact"className="gap-2">
             <span className="absolute inset-0 translate-x-[-110%] group-hover:translate-x-[110%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-[-20deg]" />
             <i className="bx bx-send text-base relative z-10 group-hover:translate-x-0.5 transition-transform duration-200" />
             <span className="relative z-10 gap-2 flex items-center">Get In Touch</span>
