@@ -1,5 +1,11 @@
 import { useEffect } from 'react'
 import { motion, useMotionValue, useSpring } from 'framer-motion'
+import {
+  SiReact,
+  SiNextdotjs,
+  SiTypescript,
+  SiPostgresql,
+} from 'react-icons/si'
 
 function useParallax(strength = 0.012) {
   const x = useMotionValue(0)
@@ -18,12 +24,10 @@ function useParallax(strength = 0.012) {
 }
 
 const TECH = [
-  { icon: 'bxl-react',      label: 'React',   color: '#38bdf8' },
-  { icon: 'bxl-nodejs',     label: 'Node.js', color: '#4ade80' },
-  { icon: 'bxl-mongodb',    label: 'MongoDB', color: '#34d399' },
-  { icon: 'bxl-javascript', label: 'JS',      color: '#facc15' },
-  { icon: 'bxl-typescript', label: 'TS',      color: '#60a5fa' },
-  { icon: 'bxl-postgresql', label: 'PostgreSQL', color: '#38bdf8' },
+  { Icon: SiReact,      label: 'React',      color: '#38bdf8' },
+  { Icon: SiNextdotjs,  label: 'Next.js',    className: 'text-slate-900 dark:text-white' },
+  { Icon: SiTypescript, label: 'TypeScript', color: '#60a5fa' },
+  { Icon: SiPostgresql, label: 'PostgreSQL', color: '#38bdf8' },
 ]
 
 export default function HeroImage() {
@@ -91,28 +95,31 @@ export default function HeroImage() {
         </motion.div>
 
         <motion.div
-          className="absolute -bottom-5 -left-10 flex items-center gap-2 px-3 py-2 rounded-xl shadow-xl shadow-slate-200/60 dark:shadow-xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
-          initial={{ opacity: 0, y: -10 }}
-          animate={{ opacity: 1, y: [0, 5, 0] }}
+          className="absolute -bottom-4 -left-10 h-9 flex items-center gap-2 px-3 rounded-xl shadow-xl shadow-slate-200/60 dark:shadow-xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: [0, -4, 0] }}
           transition={{ opacity: { delay: 1.2 }, y: { delay: 1.2, duration: 4, repeat: Infinity, ease: 'easeInOut' } }}
         >
           <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse flex-shrink-0" />
-          <div>
-            <p className="text-xs font-black text-slate-900 dark:text-white leading-none">Open to Work</p>
-            <p className="text-[9px] text-slate-400 dark:text-slate-500 mt-0.5">Available now</p>
-          </div>
+          <p className="text-xs font-black text-slate-900 dark:text-white leading-none">Open to Work</p>
         </motion.div>
 
         <motion.div
-          className="absolute -bottom-8 -right-4 flex items-center gap-1.5 px-3 py-2 rounded-xl shadow-xl shadow-slate-200/60 dark:shadow-xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
+          className="absolute -bottom-4 -right-4 h-9 flex items-center gap-2 px-3 rounded-xl shadow-xl shadow-slate-200/60 dark:shadow-xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
           initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: [0, -5, 0] }}
-          transition={{ opacity: { delay: 1.4 }, y: { delay: 1.4, duration: 4.5, repeat: Infinity, ease: 'easeInOut' } }}
+          animate={{ opacity: 1, y: [0, -4, 0] }}
+          transition={{ opacity: { delay: 1.2 }, y: { delay: 1.2, duration: 4, repeat: Infinity, ease: 'easeInOut' } }}
         >
-          {TECH.slice(0, 4).map(t => (
-            <i key={t.label} className={`bx ${t.icon} text-lg`} style={{ color: t.color }} title={t.label} />
+          {TECH.map(({ Icon, label, color, className }) => (
+            <span key={label} title={label} className="inline-flex items-center justify-center">
+              <Icon
+                className={`w-4 h-4 ${className || ''}`}
+                style={color ? { color } : undefined}
+                aria-label={label}
+              />
+            </span>
           ))}
-          <span className="text-[10px] text-slate-400 dark:text-slate-600 font-bold ml-0.5">+2</span>
+          <span className="text-[10px] text-slate-500 dark:text-slate-400 font-bold ml-0.5">+6</span>
         </motion.div>
 
         <div

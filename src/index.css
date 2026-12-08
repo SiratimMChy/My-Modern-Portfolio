@@ -2361,3 +2361,23 @@
     background-position: -200% 0;
   }
 }
+
+/* Visible thin scrollbar inside 10s Brief modal */
+.brief-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.5) transparent;
+}
+.brief-scroll::-webkit-scrollbar {
+  display: block;
+  width: 5px;
+}
+.brief-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.brief-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
+.dark .brief-scroll::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.55);
+}

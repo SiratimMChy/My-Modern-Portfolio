@@ -1,7 +1,9 @@
 import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
+import { Zap } from 'lucide-react'
 import { Button } from '../../ui/button'
 import { ModernButton } from '../../ui/modern-button'
+import RecruiterBriefModal from './RecruiterBriefModal'
 
 const ROLES = ['Full Stack Developer', 'MERN Stack Developer', 'SQA Enthusiast', 'AI/ML Enthusiast']
 
@@ -15,6 +17,7 @@ export default function HeroContent() {
   const [text, setText] = useState('')
   const [idx,  setIdx]  = useState(0)
   const [del,  setDel]  = useState(false)
+  const [showBrief, setShowBrief] = useState(false)
 
   useEffect(() => {
     const full = ROLES[idx]
@@ -67,7 +70,7 @@ export default function HeroContent() {
         transition={{ delay: 0.6 }}
       >
         Full Stack Developer skilled in the{' '}
-        <span className="text-slate-700 dark:text-slate-300 font-medium">MERN stack, TypeScript, PostgreSQL, and Java</span>, as well as an{' '}
+        <span className="text-slate-700 dark:text-slate-300 font-medium">MERN stack, Next.js, TypeScript, PostgreSQL, and Java</span>, as well as an{' '}
         <span className="text-slate-700 dark:text-slate-300 font-medium">AI/ML and SQA Enthusiast</span>.
         As a Computer Science graduate, I build scalable, secure, and AI-powered user-friendly applications that solve real-world problems.
       </motion.p>
@@ -93,7 +96,19 @@ export default function HeroContent() {
             <span className="relative z-10">View Resume</span>
           </a>
         </ModernButton>
+
+        <ModernButton
+          type="button"
+          variant="outline"
+          onClick={() => setShowBrief(true)}
+          className="group relative overflow-hidden border-sky-400/40 dark:border-sky-500/30 bg-sky-50/70 dark:bg-sky-500/10 text-sky-700 dark:text-sky-300 hover:bg-sky-100/80 dark:hover:bg-sky-500/20 hover:text-sky-800 dark:hover:text-sky-200 gap-2"
+        >
+          <Zap className="w-4 h-4 text-sky-500 dark:text-sky-400" />
+          <span>10s Brief</span>
+        </ModernButton>
       </motion.div>
+
+      <RecruiterBriefModal isOpen={showBrief} onClose={() => setShowBrief(false)} />
 
       <motion.div
         className="flex flex-col sm:flex-row items-center lg:items-start gap-5 justify-center lg:justify-start"
