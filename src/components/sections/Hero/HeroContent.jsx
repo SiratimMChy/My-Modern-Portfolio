@@ -81,7 +81,7 @@ export default function HeroContent() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.7 }}
       >
-        <ModernButton variant="gradient" className="group relative overflow-hidden" asChild>
+        <ModernButton variant="gradient" className="group relative overflow-hidden w-[156px]" asChild>
           <a href="#contact" className="gap-2">
             <span className="absolute inset-0 translate-x-[-110%] group-hover:translate-x-[110%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-[-20deg]" />
             <i className="bx bx-send text-base relative z-10 group-hover:translate-x-0.5 transition-transform duration-200" />
@@ -89,22 +89,15 @@ export default function HeroContent() {
           </a>
         </ModernButton>
 
-        <ModernButton variant="outline" className="group relative overflow-hidden hover:bg-transparent dark:hover:bg-transparent" asChild>
-          <a href="/SIRATIM MUSTAKIM CHOWDHURY_MERN Stack Developer.pdf" target="_blank" rel="noopener noreferrer" className="gap-2">
-            <span className="absolute inset-0 translate-x-[-110%] group-hover:translate-x-[110%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-[-20deg]" />
-            <i className="bx bx-file text-base relative z-10" />
-            <span className="relative z-10">View Resume</span>
-          </a>
-        </ModernButton>
-
         <ModernButton
           type="button"
           variant="outline"
           onClick={() => setShowBrief(true)}
-          className="group relative overflow-hidden border-sky-400/40 dark:border-sky-500/30 bg-sky-50/70 dark:bg-sky-500/10 text-sky-700 dark:text-sky-300 hover:bg-sky-100/80 dark:hover:bg-sky-500/20 hover:text-sky-800 dark:hover:text-sky-200 gap-2"
+          className="group relative overflow-hidden hover:bg-transparent dark:hover:bg-transparent w-[156px] gap-2"
         >
-          <Zap className="w-4 h-4 text-sky-500 dark:text-sky-400" />
-          <span>10s Brief</span>
+          <span className="absolute inset-0 translate-x-[-110%] group-hover:translate-x-[110%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-[-20deg]" />
+          <Zap className="w-4 h-4 text-sky-500 dark:text-sky-400 relative z-10" />
+          <span className="relative z-10">10s Brief</span>
         </ModernButton>
       </motion.div>
 

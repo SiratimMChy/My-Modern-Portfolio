@@ -95,7 +95,7 @@ export default function HeroImage() {
         </motion.div>
 
         <motion.div
-          className="absolute -bottom-4 -left-10 h-9 flex items-center gap-2 px-3 rounded-xl shadow-xl shadow-slate-200/60 dark:shadow-xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
+          className="absolute -bottom-[18px] -left-10 h-9 flex items-center gap-2 px-3 rounded-xl shadow-xl shadow-slate-200/60 dark:shadow-xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: [0, -4, 0] }}
           transition={{ opacity: { delay: 1.2 }, y: { delay: 1.2, duration: 4, repeat: Infinity, ease: 'easeInOut' } }}
@@ -105,7 +105,7 @@ export default function HeroImage() {
         </motion.div>
 
         <motion.div
-          className="absolute -bottom-4 -right-4 h-9 flex items-center gap-2 px-3 rounded-xl shadow-xl shadow-slate-200/60 dark:shadow-xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
+          className="absolute -bottom-[18px] -right-4 h-9 flex items-center gap-2 px-3 rounded-xl shadow-xl shadow-slate-200/60 dark:shadow-xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: [0, -4, 0] }}
           transition={{ opacity: { delay: 1.2 }, y: { delay: 1.2, duration: 4, repeat: Infinity, ease: 'easeInOut' } }}
@@ -124,7 +124,7 @@ export default function HeroImage() {
 
         <div
           className="absolute inset-0 rounded-2xl -z-10 border border-slate-200 dark:border-slate-800 bg-[#EBE8E0] dark:bg-slate-900"
-          style={{ transform: 'rotate(6deg) translate(8px, 8px)' }}
+          style={{ transform: 'rotate(5.2deg) translate(6px, 6px)' }}
         />
       </div>
     </motion.div>

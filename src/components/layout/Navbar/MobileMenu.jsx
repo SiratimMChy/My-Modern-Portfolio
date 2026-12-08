@@ -1,6 +1,6 @@
 import React from 'react';
 import { navLinks } from './navLinks';
-import { Moon, Sun, Download } from 'lucide-react';
+import { Moon, Sun, FileText } from 'lucide-react';
 
 const MobileMenu = ({ activeSection, closeMobileMenu, darkMode, toggleDarkMode }) => {
   const getMobileLinkClasses = (sectionId) => {
@@ -40,10 +40,11 @@ const MobileMenu = ({ activeSection, closeMobileMenu, darkMode, toggleDarkMode }
 
           <a
             href="/SIRATIM MUSTAKIM CHOWDHURY_MERN Stack Developer.pdf"
-            download="SIRATIM_MUSTAKIM_CHOWDHURY_MERN_Stack_Developer.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors flex items-center gap-2 hover:scale-105 transform duration-200"
           >
-            <Download className="w-4 h-4" />
+            <FileText className="w-4 h-4" />
             Resume
           </a>
         </div>

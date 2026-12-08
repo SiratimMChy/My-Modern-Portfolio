@@ -1,6 +1,6 @@
 import React, { useRef, useEffect, useState } from 'react';
 import { gsap } from 'gsap';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, FileText } from 'lucide-react';
 
 import Logo from './Logo';
 import DesktopMenu from './DesktopMenu';
@@ -85,8 +85,17 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
 
           <NavbarActions darkMode={darkMode} toggleDarkMode={toggleDarkMode} />
 
-          {/* Mobile menu button */}
-          <div className="-mr-2 flex xl:hidden">
+          {/* Mobile Resume + menu button */}
+          <div className="-mr-2 flex items-center gap-2 xl:hidden">
+            <a
+              href="/SIRATIM MUSTAKIM CHOWDHURY_MERN Stack Developer.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 shadow-sm shadow-sky-500/20 text-white px-3 py-1.5 rounded-md text-xs font-medium transition-colors flex items-center gap-1.5"
+            >
+              <FileText className="w-3.5 h-3.5" />
+              Resume
+            </a>
             <button
               type="button"
               onClick={toggleMobileMenu}
