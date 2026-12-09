@@ -168,13 +168,14 @@ export default function Skills() {
               <span className="relative z-10 gap-2 flex items-center">Let's Work Together</span>
             </a>
           </ModernButton>
-          <ModernButton variant="outline" asChild>
+          <ModernButton variant="outline" className="group relative overflow-hidden hover:bg-transparent dark:hover:bg-transparent" asChild>
             <a
               href="#projects"
               className="gap-2"
             >
-              <i className="bx bx-folder text-base" />
-              View Projects
+              <span className="absolute inset-0 translate-x-[-110%] group-hover:translate-x-[110%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-[-20deg]" />
+              <i className="bx bx-folder text-base relative z-10" />
+              <span className="relative z-10">View Projects</span>
             </a>
           </ModernButton>
         </motion.div>

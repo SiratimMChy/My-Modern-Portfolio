@@ -1,4 +1,6 @@
+import { useState } from 'react'
 import { motion } from 'framer-motion'
+import { Copy, Check } from 'lucide-react'
 import { Card } from '../../ui/card'
 import { Button } from '../../ui/button'
 import ContactForm from './ContactForm'
@@ -13,6 +15,17 @@ const fade = (delay = 0) => ({
 })
 
 export default function Contact() {
+  const [copied, setCopied] = useState(false)
+
+  const handleCopyEmail = async (email) => {
+    try {
+      await navigator.clipboard.writeText(email)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2000)
+    } catch {
+      // Ignore clipboard permission failures
+    }
+  }
 
   return (
     <section id="contact" className="relative pt-4 pb-8 sm:pt-8 sm:pb-12 overflow-hidden bg-[#F5F5F0]/50 dark:bg-[#060810] transition-colors duration-300">
@@ -58,7 +71,7 @@ export default function Contact() {
 
           
           <motion.div className="h-full" {...fade(0.1)}>
-            <Card className="rounded-2xl bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 h-full flex flex-col overflow-hidden">
+            <Card className="rounded-xl bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 h-full flex flex-col overflow-hidden">
 
               
               <div className="p-5 border-b border-slate-200 dark:border-slate-800">
@@ -87,7 +100,7 @@ export default function Contact() {
                       style={{ background: c.color + '15' }}>
                       <i className={`bx ${c.icon} text-sm`} style={{ color: c.color }} />
                     </div>
-                    <div className="min-w-0">
+                    <div className="flex-1 min-w-0">
                       <p className="text-[9px] font-bold tracking-[0.12em] uppercase text-slate-400 dark:text-slate-600">{c.label}</p>
                       {c.href ? (
                         <a href={c.href} className="text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-sky-500 dark:hover:text-sky-400 transition-colors truncate block">
@@ -97,6 +110,26 @@ export default function Contact() {
                         <p className="text-xs font-medium text-slate-700 dark:text-slate-300">{c.value}</p>
                       )}
                     </div>
+                    {c.label === 'Email' && (
+                      <button
+                        type="button"
+                        onClick={() => handleCopyEmail(c.value)}
+                        aria-label="Copy email address"
+                        className="ml-auto inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[10px] font-semibold border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-white/[0.04] text-slate-600 dark:text-slate-300 hover:border-sky-400 dark:hover:border-sky-500 hover:text-sky-600 dark:hover:text-sky-400 transition-colors flex-shrink-0"
+                      >
+                        {copied ? (
+                          <>
+                            <Check className="w-3 h-3 text-emerald-500" />
+                            <span className="text-emerald-600 dark:text-emerald-400">Copied!</span>
+                          </>
+                        ) : (
+                          <>
+                            <Copy className="w-3 h-3" />
+                            <span>Copy</span>
+                          </>
+                        )}
+                      </button>
+                    )}
                   </motion.div>
                 ))}
               </div>
@@ -117,7 +150,7 @@ export default function Contact() {
                       <Button
                         variant="outline"
                         size="icon"
-                        className="w-11 h-11 rounded-md group hover:bg-transparent dark:hover:bg-transparent transition-all duration-300 hover:shadow-sm"
+                        className="w-11 h-11 rounded-lg group hover:bg-transparent dark:hover:bg-transparent transition-all duration-300 hover:shadow-sm"
                         asChild
                       >
                         <a
@@ -143,7 +176,7 @@ export default function Contact() {
 
           
           <motion.div className="h-full" {...fade(0.2)}>
-            <Card className="rounded-2xl p-6 sm:p-8 bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 h-full">
+            <Card className="rounded-xl p-6 sm:p-8 bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 h-full">
             <p className="text-sm font-black text-slate-900 dark:text-white mb-1">Send a Message</p>
             <div className="h-[2px] w-6 rounded-full mb-6" style={{ background: '#818cf8' }} />
 

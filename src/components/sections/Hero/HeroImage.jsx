@@ -44,7 +44,7 @@ export default function HeroImage() {
       <div className="relative w-[260px] sm:w-[300px] lg:w-[340px] max-[360px]:scale-[0.8] max-[360px]:origin-center transition-transform duration-300">
 
         <motion.div
-          className="relative rounded-2xl overflow-hidden shadow-2xl"
+          className="relative rounded-xl overflow-hidden shadow-2xl"
           style={{ rotate: 3 }}
           whileHover={{ rotate: 0, scale: 1.02, transition: { duration: 0.3 } }}
         >
@@ -123,7 +123,7 @@ export default function HeroImage() {
         </motion.div>
 
         <div
-          className="absolute inset-0 rounded-2xl -z-10 border border-slate-200 dark:border-slate-800 bg-[#EBE8E0] dark:bg-slate-900"
+          className="absolute inset-0 rounded-xl -z-10 border border-slate-200 dark:border-slate-800 bg-[#EBE8E0] dark:bg-slate-900"
           style={{ transform: 'rotate(5.2deg) translate(6px, 6px)' }}
         />
       </div>

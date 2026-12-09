@@ -11,6 +11,13 @@ const groq = new Groq({
   dangerouslyAllowBrowser: true, 
 });
 
+const QUICK_QUESTIONS = [
+  'Who is Siratim?',
+  'Why should we hire Siratim?',
+  'What are his skills?',
+  'What are his best projects?',
+];
+
 const AiChatbot = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState(() => {
@@ -38,11 +45,12 @@ const AiChatbot = () => {
     ]);
   };
 
-  const handleSend = async () => {
-    if (!input.trim()) return;
+  const handleSend = async (overrideText) => {
+    const raw = typeof overrideText === 'string' ? overrideText : input;
+    if (!raw.trim() || isLoading) return;
 
-    const userText = input.trim();
-    setInput('');
+    const userText = raw.trim();
+    if (typeof overrideText !== 'string') setInput('');
 
     const newMessages = [...messages, { role: 'user', content: userText }];
     setMessages(newMessages);
@@ -88,7 +96,7 @@ const AiChatbot = () => {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.9 }}
             transition={{ duration: 0.2 }}
-            className="mb-4 w-[calc(100vw-2rem)] sm:w-[400px] h-[500px] max-h-[75vh] flex flex-col bg-white dark:bg-[#0f172a] rounded-2xl shadow-2xl overflow-hidden border border-slate-200 dark:border-slate-800"
+            className="mb-4 w-[calc(100vw-2rem)] sm:w-[400px] h-[500px] max-h-[75vh] flex flex-col bg-white dark:bg-[#0f172a] rounded-xl shadow-2xl overflow-hidden border border-slate-200 dark:border-slate-800"
           >
             <div className="flex items-center justify-between px-4 py-3 bg-gradient-to-r from-sky-500 to-indigo-500 text-white">
               <div className="flex items-center gap-2">
@@ -137,6 +145,20 @@ const AiChatbot = () => {
                   )}
                 </div>
               ))}
+              {messages.length === 1 && !isLoading && (
+                <div className="flex flex-wrap gap-1.5 pl-10">
+                  {QUICK_QUESTIONS.map((q) => (
+                    <button
+                      key={q}
+                      type="button"
+                      onClick={() => handleSend(q)}
+                      className="text-[11px] font-medium px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-sky-600 dark:text-sky-400 hover:border-sky-400 dark:hover:border-sky-500 hover:bg-sky-50 dark:hover:bg-sky-500/10 transition-colors text-left"
+                    >
+                      {q}
+                    </button>
+                  ))}
+                </div>
+              )}
               {isLoading && (
                 <div className="flex gap-2 justify-start">
                   <div className="w-8 h-8 rounded-full bg-sky-100 dark:bg-sky-900/30 flex items-center justify-center flex-shrink-0">
@@ -178,7 +200,7 @@ const AiChatbot = () => {
 
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className={`w-14 h-14 rounded-full flex items-center justify-center shadow-sm transition-all duration-300 hover:scale-105 active:scale-95 ${
+        className={`w-14 h-14 rounded-xl flex items-center justify-center shadow-sm transition-all duration-300 hover:scale-105 active:scale-95 ${
           isOpen 
             ? 'bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300' 
             : 'bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 text-white'

@@ -61,7 +61,7 @@ const ProjectDetail = ({ project, onClose }) => {
       data-lenis-prevent
     >
       <motion.div
-        className="bg-background max-w-6xl w-full max-h-[95vh] overflow-y-auto shadow-2xl border border-border rounded-lg"
+        className="bg-background max-w-6xl w-full max-h-[95vh] overflow-y-auto shadow-2xl border border-border rounded-xl"
         onClick={(e) => e.stopPropagation()}
         variants={containerVariants}
         initial="hidden"

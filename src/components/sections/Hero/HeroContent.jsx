@@ -119,7 +119,7 @@ export default function HeroContent() {
               whileHover={{ scale: 1.1, y: -2 }}
               whileTap={{ scale: 0.95 }}
             >
-              <Button variant="outline" size="icon" className="w-11 h-11 rounded-md group hover:bg-transparent dark:hover:bg-transparent transition-all duration-300 hover:shadow-sm" asChild>
+              <Button variant="outline" size="icon" className="w-11 h-11 rounded-lg group hover:bg-transparent dark:hover:bg-transparent transition-all duration-300 hover:shadow-sm" asChild>
                 <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}>
                   <i className={`bx ${s.icon} text-xl transition-all duration-300 ${
                     s.icon === 'bxl-linkedin' ? 'group-hover:text-[#0077b5]' :

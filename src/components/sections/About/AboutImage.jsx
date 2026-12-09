@@ -18,14 +18,14 @@ export default function AboutImage() {
     >
       <div className="absolute w-64 h-64 rounded-full blur-3xl opacity-20 bg-gradient-to-tr from-sky-400 to-violet-500" />
       <div className="relative w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 flex-shrink-0">
-        <div className="w-full h-full rounded-3xl p-[2.5px]" style={{ background: 'linear-gradient(135deg,#38bdf8,#818cf8,#c084fc)' }}>
-          <div className="w-full h-full rounded-[22px] overflow-hidden bg-[#EBE8E0] dark:bg-slate-900">
+        <div className="w-full h-full rounded-xl p-[2.5px]" style={{ background: 'linear-gradient(135deg,#38bdf8,#818cf8,#c084fc)' }}>
+          <div className="w-full h-full rounded-[10px] overflow-hidden bg-[#EBE8E0] dark:bg-slate-900">
             <img src="/profile-image.jpg" alt="Siratim Mustakim Chowdhury" className="w-full h-full object-cover" style={{ objectPosition: '50% 10%' }} />
           </div>
         </div>
 
         <motion.div
-          className="absolute -bottom-4 -right-4 px-4 py-3 rounded-2xl shadow-xl shadow-slate-200/60 dark:shadow-xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
+          className="absolute -bottom-4 -right-4 px-4 py-3 rounded-xl shadow-xl shadow-slate-200/60 dark:shadow-xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
           initial={{ opacity: 0, scale: 0.8 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
@@ -36,7 +36,7 @@ export default function AboutImage() {
         </motion.div>
 
         <motion.div
-          className="absolute -top-4 -left-4 w-12 h-12 rounded-2xl flex items-center justify-center shadow-xl"
+          className="absolute -top-4 -left-4 w-12 h-12 rounded-xl flex items-center justify-center shadow-xl"
           style={{ background: 'linear-gradient(135deg,#0ea5e9,#6366f1)' }}
           initial={{ opacity: 0, scale: 0.8 }}
           whileInView={{ opacity: 1, scale: 1 }}

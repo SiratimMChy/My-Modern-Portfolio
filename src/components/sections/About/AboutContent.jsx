@@ -55,9 +55,9 @@ export default function AboutContent() {
           <span className="text-violet-600 dark:text-violet-400 font-bold">Codeforces</span> (Pupil, 1202),{' '}
           <span className="text-indigo-600 dark:text-indigo-400 font-bold">CodeChef</span> (2 Star, 1446), and{' '}
           <span className="text-cyan-600 dark:text-cyan-400 font-bold">LeetCode</span>, while expanding my skills in{' '}
-          <span className="text-slate-900 dark:text-white font-bold">AI/ML and SQA</span>. Currently, I am looking for{' '}
+          <span className="text-slate-900 dark:text-white font-bold">AI/ML and SQA</span>. Currently, I am seeking{' '}
           <span className="text-slate-900 dark:text-white font-bold">Junior Developer, Internship, or entry-level SQA</span>{' '}
-          opportunities to build reliable, scalable solutions alongside an experienced team.
+          roles where I can learn from experienced professionals, gain hands-on experience, and contribute to real-world projects.
         </p>
       </motion.div>
 
@@ -106,10 +106,11 @@ export default function AboutContent() {
             <span className="relative z-10 gap-2 flex items-center">Let's Connect</span>
           </a>
         </ModernButton>
-        <ModernButton variant="outline" asChild>
+        <ModernButton variant="outline" className="group relative overflow-hidden hover:bg-transparent dark:hover:bg-transparent" asChild>
           <a href="#projects" className="gap-2">
-            <i className="bx bx-folder text-base" />
-            View Projects
+            <span className="absolute inset-0 translate-x-[-110%] group-hover:translate-x-[110%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-[-20deg]" />
+            <i className="bx bx-folder text-base relative z-10" />
+            <span className="relative z-10">View Projects</span>
           </a>
         </ModernButton>
       </motion.div>

@@ -52,7 +52,7 @@ export default function SkillCategoryCard({ cat }) {
         boxShadow: '0 8px 16px rgba(59, 130, 246, 0.08)'
       }}
     >
-      <Card className="relative overflow-hidden h-full rounded-2xl
+      <Card className="relative overflow-hidden h-full rounded-xl
         bg-white shadow-md shadow-slate-200/40 dark:shadow-none dark:bg-white/[0.03]
         border border-slate-200 dark:border-slate-800
         hover:border-slate-300 dark:hover:border-slate-700

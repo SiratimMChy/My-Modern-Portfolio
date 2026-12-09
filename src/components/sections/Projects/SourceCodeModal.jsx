@@ -8,7 +8,7 @@ export default function SourceCodeModal({ isOpen, onClose, githubLink }) {
     <AnimatePresence>
       {isOpen && (
         <motion.div
-          className="fixed inset-0 bg-black/40 backdrop-blur-sm flex items-center justify-center z-[70] p-4 rounded-2xl"
+          className="fixed inset-0 bg-black/40 backdrop-blur-sm flex items-center justify-center z-[70] p-4 rounded-xl"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -18,7 +18,7 @@ export default function SourceCodeModal({ isOpen, onClose, githubLink }) {
           }}
         >
           <motion.div
-            className="bg-white dark:bg-[#0A0D14] border border-slate-200 dark:border-slate-800 p-6 rounded-2xl shadow-2xl w-full max-w-xs"
+            className="bg-white dark:bg-[#0A0D14] border border-slate-200 dark:border-slate-800 p-6 rounded-xl shadow-2xl w-full max-w-xs"
             initial={{ scale: 0.9, y: 20, opacity: 0 }}
             animate={{ scale: 1, y: 0, opacity: 1 }}
             exit={{ scale: 0.9, y: 20, opacity: 0 }}

@@ -13,7 +13,7 @@ function ExperienceCard({ exp, i }) {
       transition={{ duration: 0.6, delay: 0.1 }}
       whileHover={{ y: -2, transition: { duration: 0.2 } }}
     >
-      <Card className="rounded-2xl bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 overflow-hidden w-full transition-colors group-hover:border-slate-300 dark:group-hover:border-slate-700">
+      <Card className="rounded-xl bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 overflow-hidden w-full transition-colors group-hover:border-slate-300 dark:hover:border-slate-700">
         <CardContent className="p-6 pt-6">
         
         <div className="flex items-start justify-between gap-3 mb-3">

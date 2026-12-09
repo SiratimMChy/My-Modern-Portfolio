@@ -91,7 +91,7 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
               href="/SIRATIM MUSTAKIM CHOWDHURY_MERN Stack Developer.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 shadow-sm shadow-sky-500/20 text-white px-3 py-1.5 rounded-md text-xs font-medium transition-colors flex items-center gap-1.5"
+              className="h-9 bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 shadow-sm shadow-sky-500/20 text-white px-3 rounded-md text-xs font-medium transition-colors inline-flex items-center gap-1.5"
             >
               <FileText className="w-3.5 h-3.5" />
               Resume
@@ -99,10 +99,10 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
             <button
               type="button"
               onClick={toggleMobileMenu}
-              className="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-600 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none [-webkit-tap-highlight-color:transparent] transition-colors"
+              className="h-9 w-9 inline-flex items-center justify-center rounded-lg text-gray-400 hover:text-gray-600 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none [-webkit-tap-highlight-color:transparent] transition-colors"
             >
               <span className="sr-only">Open main menu</span>
-              {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+              {isMobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
           </div>
         </div>

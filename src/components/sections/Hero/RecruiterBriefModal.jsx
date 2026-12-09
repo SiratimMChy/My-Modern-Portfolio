@@ -139,7 +139,7 @@ export default function RecruiterBriefModal({ isOpen, onClose }) {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.94, y: 16 }}
             transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-            className="w-full max-w-2xl max-h-[86vh] flex flex-col rounded-2xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden"
+            className="w-full max-w-2xl max-h-[86vh] flex flex-col rounded-xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden"
           >
             {/* Header */}
             <div className="flex items-start justify-between gap-4 px-5 pt-4 pb-3 sm:px-6 sm:pt-5 sm:pb-3.5 border-b border-slate-200 dark:border-slate-800 flex-shrink-0">
@@ -228,7 +228,7 @@ export default function RecruiterBriefModal({ isOpen, onClose }) {
                       key={proj.name}
                       type="button"
                       onClick={handleViewProjects}
-                      className="flex flex-col items-start text-left p-2 rounded-lg bg-white dark:bg-white/[0.04] border border-slate-200 dark:border-slate-700/80 hover:border-sky-400 dark:hover:border-sky-500 transition-colors"
+                      className="flex flex-col items-start text-left p-2 rounded-xl bg-white dark:bg-white/[0.04] border border-slate-200 dark:border-slate-700/80 hover:border-sky-400 dark:hover:border-sky-500 transition-colors"
                     >
                       <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-800 dark:text-slate-100 mb-1">
                         <span className="w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ background: proj.color }} />
