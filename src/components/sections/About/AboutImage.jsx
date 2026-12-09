@@ -20,7 +20,7 @@ export default function AboutImage() {
       <div className="relative w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 flex-shrink-0">
         <div className="w-full h-full rounded-xl p-[2.5px]" style={{ background: 'linear-gradient(135deg,#38bdf8,#818cf8,#c084fc)' }}>
           <div className="w-full h-full rounded-[10px] overflow-hidden bg-[#EBE8E0] dark:bg-slate-900">
-            <img src="/profile-image.jpg" alt="Siratim Mustakim Chowdhury" className="w-full h-full object-cover" style={{ objectPosition: '50% 10%' }} />
+            <img src="/profile-image.jpg" alt="Siratim Mustakim Chowdhury" loading="lazy" decoding="async" className="w-full h-full object-cover" style={{ objectPosition: '50% 10%' }} />
           </div>
         </div>
 

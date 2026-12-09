@@ -29,7 +29,7 @@ export default function Footer() {
         >
           <Button
             asChild
-            className="group relative w-8 h-8 rounded-sm flex items-center justify-center overflow-hidden hover:bg-transparent dark:hover:bg-transparent transition-all duration-300"
+            className="group relative w-8 h-8 rounded-lg flex items-center justify-center overflow-hidden hover:bg-transparent dark:hover:bg-transparent transition-all duration-300"
             variant="outline"
           >
             <a href="#home" aria-label="Back to home">

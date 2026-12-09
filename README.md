@@ -6,9 +6,9 @@
 ![Vite](https://img.shields.io/badge/Vite-5.0.8-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4.0-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-12.24-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-3.14.2-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-3.15.0-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
 
-**A modern, scalable, and responsive web portfolio designed to showcase my experience in full-stack development.**
+**A modern, responsive developer portfolio built to showcase full-stack projects, technical experience, and quick recruiter workflows.**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://siratim-portfolio.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chysiratimmustakim@gmail.com)
@@ -21,87 +21,89 @@
 
 ## **Overview**
 
-Welcome to my portfolio! I built this space not just to list my skills, but to showcase my passion for creating modern, high-performance web experiences. Every detail here—from the interactive animations to the custom AI assistant—was crafted with clean code, scalability, and an excellent user experience in mind. It's a true reflection of how I approach real-world software development.
+Welcome to my portfolio! I built this site to present my full-stack development work, academic background, and technical experience in a clean, interactive way. Every part of the site, from the 10-second Recruiter Brief modal to the custom AI assistant, is organized around modular React components, extracted data files, and smooth animations.
 
 ## **What Makes This Portfolio Special?**
 
-- **Built-in AI Assistant:** I integrated a custom AI chatbot (powered by the incredibly fast **Groq API**) right into the site! You can chat with it to learn more about my background, skills, and projects in real-time.
-- **Immersive 3D & Animations:** Instead of a static page, I used **Framer Motion** and **GSAP** to add dynamic floating 3D cards, interactive particle backgrounds, and buttery-smooth scroll effects.
-- **Responsive & Accessible:** Designed mobile-first using **Tailwind CSS**. It looks great on any screen size and is fully keyboard navigable because accessibility is a priority.
-- **Glassmorphism & Theming:** A sleek, modern UI with a seamless dark and light mode toggle that feels premium, polished, and easy on the eyes.
-- **Scalable Architecture:** Under the hood, the codebase is highly modular, DRY, and scalable. I’ve separated the static data from the UI components for effortless maintainability.
+- **Built-in AI Assistant (`AiChatbot`):** Powered by the **Groq API**, featuring 4 one-click starter questions, markdown formatting, and persisted chat history (`localStorage`) so visitors and recruiters can quickly ask about my background, skills, and projects.
+- **10s Recruiter Brief Modal:** A dedicated quick-summary modal in the Hero section that lets busy recruiters review target roles, core stack, experience, competitive programming ratings, and key projects at a glance, with one-click email copy and resume download.
+- **Interactive Project Showcase:** A **Swiper**-powered project carousel with category filtering (`All`, `Web`, `Backend`, `Mobile`), full project detail modals, and multi-repo source code modals (`Frontend` / `Backend`).
+- **Smooth Motion & Scroll:** Combines **Framer Motion** micro-interactions, **GSAP** ScrollTrigger reveals, particle backgrounds, and **Lenis** smooth scrolling.
+- **Consistent Theme & UI System:** Seamless light and dark modes built with **Tailwind CSS**, reusable **shadcn/ui**-style primitives, and unified border radii across buttons, cards, and modals.
+- **Modular Architecture:** Static content (projects, skills, experience, education, certifications, and contact links) is cleanly separated inside `src/data/` and `src/lib/`.
 
 ---
 
 ## **Core Features**
 
-- **Theme Support:** Clean Dark and Light modes built with Tailwind CSS and glassmorphism.
-- **AI Assistant:** A built-in chatbot powered by the Groq API that can answer questions about my background and projects.
-- **Smooth Scrolling:** Uses Lenis to make page scrolling feel fluid and natural.
-- **Contact Form:** Working contact form built with EmailJS so messages go straight to my inbox without a custom backend.
-- **Animations:** Subtle scroll triggers and hover effects built with GSAP and Framer Motion.
-- **Responsive Design:** Mobile-first layouts that adapt well to any screen size.
+- **Dark & Light Mode:** Persistent theme switching stored in `localStorage` with system preference fallback.
+- **Hero & View Resume Actions:** Typewriter role showcase, `Get In Touch` and `10s Brief` CTAs, plus direct `Resume` preview links in the navbar.
+- **AI Assistant Chatbot:** Real-time Groq-powered Q&A (`openai/gpt-oss-120b`) with quick-question chips and a grounded system prompt (`src/lib/chatbotPrompt.js`).
+- **Contact Form & One-Click Copy:** Working EmailJS contact form (`@emailjs/browser`) paired with instant one-click email copying.
+- **Lazy-Loaded Sections:** Route-level section code splitting with React `lazy` and `Suspense` plus manual Vite chunking.
 
 ---
 
 ## **Technology Stack**
 
 ### **Frontend & Build Tools**
-- **React 18**
-- **Vite 5**
-- **Tailwind CSS 3.4**
+- **React 18** (`^18.2.0`)
+- **Vite 5** (`^5.0.8`)
+- **Tailwind CSS 3.4** (`^3.4.0`)
 
 ### **AI & Integrations**
 - **Groq API (`groq-sdk`)**
-- **React Markdown**
+- **React Markdown (`react-markdown`)**
 - **EmailJS (`@emailjs/browser`)**
 
-### **State Management & Animation**
-- **Framer Motion 12**
-- **GSAP 3**
-- **Swiper**
-- **Lenis**
+### **Animation & Carousel**
+- **Framer Motion 12** (`^12.24.0`)
+- **GSAP 3.15** (`^3.15.0`)
+- **Swiper 12** (`^12.2.0`)
+- **Lenis** (`^1.3.23`)
 
-### **Utilities & Packages**
-- **Radix UI / Lucide React / Boxicons**
-- **clsx & tailwind-merge**
+### **UI Primitives & Icons**
+- **Radix UI Slot (`@radix-ui/react-slot`)** & **class-variance-authority**
+- **Lucide React**, **React Icons**, & **Boxicons**
+- **clsx** & **tailwind-merge**
 
 ---
 
 ## **Why I Chose This Stack**
 
-When planning this portfolio, I wanted it to be fast, interactive, and easy to maintain. I went with **React** and **Vite** as the core foundation because of the great developer experience and fast build times. For styling, **Tailwind CSS** was the obvious choice to handle the glassmorphism and theme toggling without writing messy custom CSS files.
+When planning this portfolio, I wanted it to be fast, interactive, and easy to maintain. I used **React** and **Vite** for fast builds and clean component composition, along with **Tailwind CSS** and reusable `ui/` primitives to keep spacing, dark mode, and border radius consistent across every section.
 
-Since I wanted the site to feel alive, I brought in **Framer Motion** for micro-interactions (like the hover effects on the skill cards) and **GSAP** for the heavier scroll animations. To make sure those scroll animations didn't feel janky, I hooked up **Lenis** to give the entire page a smooth, native-feeling scroll experience.
-
-Finally, I wanted a few interactive features without spinning up a heavy backend. I used the **Groq API** for the AI chatbot because its response time is ridiculously fast, and **EmailJS** to handle the contact form submissions securely from the frontend.
+For motion, **Framer Motion** handles hover states and modal transitions, **GSAP** drives scroll-triggered reveals, **Swiper** powers the responsive project carousel, and **Lenis** keeps vertical scrolling smooth. Using the **Groq API** and **EmailJS** lets the AI assistant and contact form run cleanly without maintaining a separate backend server.
 
 ---
 
 ## **Project Architecture**
 
-The repository is modularly organized for maintainability and scalability. All core components are separated logically:
+All UI sections, shared primitives, and static datasets are organized under `src/`:
 
 ```text
 src/
-├── components/          # UI Sections and Layout Components
-│   ├── AiChatbot/       # Groq-powered AI Assistant Chatbot
+├── components/
+│   ├── AiChatbot/             # Groq-powered AI assistant with quick questions
 │   │   └── AiChatbot.jsx
-│   ├── layout/          # Global layout components
-│   │   ├── Footer/      # Modular global footer
+│   ├── layout/                # Global navigation and footer
+│   │   ├── Footer/
 │   │   │   ├── Footer.jsx
 │   │   │   ├── FooterLinks.jsx
 │   │   │   └── FooterSocials.jsx
-│   │   └── Navbar/      # Modular responsive navigation
+│   │   └── Navbar/
 │   │       ├── Navbar.jsx
 │   │       ├── DesktopMenu.jsx
 │   │       ├── MobileMenu.jsx
 │   │       ├── NavbarActions.jsx
 │   │       ├── Logo.jsx
 │   │       └── navLinks.js
-│   ├── sections/        # Lazy-loaded page sections
+│   ├── sections/              # Lazy-loaded page sections
 │   │   ├── About/
-│   │   │   └── About.jsx
+│   │   │   ├── About.jsx
+│   │   │   ├── AboutContent.jsx
+│   │   │   ├── AboutHeader.jsx
+│   │   │   └── AboutImage.jsx
 │   │   ├── Certifications/
 │   │   │   └── Certifications.jsx
 │   │   ├── Contact/
@@ -115,92 +117,97 @@ src/
 │   │   │   └── Experience.jsx
 │   │   ├── Hero/
 │   │   │   ├── Hero.jsx
-│   │   │   └── HeroContent.jsx
+│   │   │   ├── HeroBackground.jsx
+│   │   │   ├── HeroContent.jsx
+│   │   │   ├── HeroImage.jsx
+│   │   │   └── RecruiterBriefModal.jsx
 │   │   ├── Projects/
 │   │   │   ├── Projects.jsx
 │   │   │   ├── ProjectCard.jsx
-│   │   │   └── ProjectDetail.jsx
+│   │   │   ├── ProjectTechTags.jsx
+│   │   │   ├── ProjectDetail.jsx
+│   │   │   ├── ProjectDetailHeader.jsx
+│   │   │   ├── ProjectDetailHighlights.jsx
+│   │   │   ├── ProjectDetailLinks.jsx
+│   │   │   ├── ProjectDetailOverview.jsx
+│   │   │   ├── ProjectDetailTech.jsx
+│   │   │   └── SourceCodeModal.jsx
 │   │   └── Skills/
 │   │       ├── Skills.jsx
 │   │       └── SkillCategoryCard.jsx
-│   └── ui/              # Reusable UI primitives
+│   └── ui/                    # Reusable UI primitives
 │       ├── BackgroundParticles.jsx
-│       └── ... (buttons, cards, badges)
+│       ├── BrandLogo.jsx
+│       ├── badge.jsx
+│       ├── button.jsx
+│       ├── card.jsx
+│       └── modern-button.jsx
 │
-├── data/                # Extracted static data for cleaner components
-│   ├── certificationsData.js # Static data for credentials
-│   ├── contactData.js   # Contact info & social links
-│   ├── educationData.js # Degrees & academic projects
-│   ├── experienceData.js# Work history & responsibilities
-│   ├── projectsData.js  # Project details, tech stacks & links
-│   └── skillsData.js    # Technical skills & categories
+├── data/                      # Extracted static data for sections
+│   ├── certificationsData.js
+│   ├── contactData.js
+│   ├── educationData.js
+│   ├── experienceData.js
+│   ├── projectsData.js
+│   └── skillsData.js
 │
-├── lib/                 # Shared utilities and configurations
-│   ├── chatbotPrompt.js # AI persona and system prompt configuration
-│   ├── techConfig.js    # Centralized UI configuration for tech stack badges
-│   └── utils.js         # clsx and tailwind-merge utilities
+├── lib/                       # Shared utilities and configurations
+│   ├── chatbotPrompt.js       # Grounded system prompt for the AI assistant
+│   ├── techConfig.js          # Tech badge icons and color mappings
+│   └── utils.js               # clsx and tailwind-merge helper
 │
-├── utils/               # Helper functions and logic handlers
-│   ├── cursorEffects.js # Custom interactive cursor logic
-│   ├── gsapAnimations.js# Global GSAP timeline sequences
-│   ├── performanceMonitor.js # Metric tracking for optimizations
-│   └── soundEffects.js  # Audio interactions
-│
-├── App.jsx              # Root layout, routing, and theme orchestration
-├── main.jsx             # React DOM entry point
-└── index.css            # Global styles and Tailwind configuration
+├── App.jsx                    # Root layout, Lenis/GSAP setup, lazy sections
+├── main.jsx                   # React DOM entry point
+└── index.css                  # Global styles, custom scrollbars, Tailwind CSS variables
 ```
 
 ### **Component Flow & Architecture**
 
 ```mermaid
 graph TD
-    %% Global & Layout
     A["App.jsx (Root)"] --> Layout["Layout (Navbar & Footer)"]
-    A --> Utils["Global Utils<br/>(GSAP, Lenis, Cursor)"]
-    A --> Sections{"Lazy Loaded<br/>Sections"}
-    A -.-> AI["AiChatbot<br/>(Groq API)"]
-    A -.-> BG["BackgroundParticles<br/>(Global UI)"]
-    
-    %% Sections
-    Sections --> Hero["Hero"]
-    Sections --> About["About"]
-    Sections --> Projects["Projects/"]
+    A --> Scroll["GSAP ScrollTrigger & Lenis"]
+    A --> Sections{"Lazy Loaded Sections"}
+    A -.-> AI["AiChatbot (Groq API)"]
+
+    Sections --> Hero["Hero/"]
+    Sections --> About["About/"]
     Sections --> Skills["Skills/"]
     Sections --> Education["Education/"]
+    Sections --> Experience["Experience/"]
     Sections --> Certifications["Certifications/"]
+    Sections --> Projects["Projects/"]
     Sections --> Contact["Contact/"]
-    
-    %% Sub-components
+
+    Hero --> RBM["RecruiterBriefModal"]
     Projects --> PC["ProjectCard"]
     Projects --> PD["ProjectDetail Modal"]
+    Projects --> SCM["SourceCodeModal"]
     Skills --> SC["SkillCategoryCard"]
     Education --> AP["AcademicProjects"]
     Education --> RS["RelevantSubjects"]
     Contact --> CF["ContactForm (EmailJS)"]
-    
-    %% Data & Config
-    Data[("src/data/<br/>(Static Data)")] -. "Feeds Data" .-> Projects
+
+    Data[("src/data/ Static Data")] -. "Feeds Data" .-> Projects
     Data -. "Feeds Data" .-> Skills
     Data -. "Feeds Data" .-> Education
+    Data -. "Feeds Data" .-> Experience
     Data -. "Feeds Data" .-> Certifications
     Data -. "Feeds Data" .-> Contact
-    
+
     Config["src/lib/techConfig.js"] -. "UI Config" .-> PC
     Config -. "UI Config" .-> PD
     Config -. "UI Config" .-> SC
-    
-    %% Shared UI
-    UI["src/components/ui/<br/>(Buttons, Cards, Badges)"] -. "Used By" .-> Sections
-    
-    %% Styling
+    Prompt["src/lib/chatbotPrompt.js"] -. "System Prompt" .-> AI
+    UI["src/components/ui/ Primitives"] -. "Used By" .-> Sections
+
     style A fill:#4F46E5,stroke:#fff,stroke-width:2px,color:#fff
     style Sections fill:#D97706,stroke:#fff,stroke-width:2px,color:#fff
     style Data fill:#2563EB,stroke:#fff,stroke-width:2px,color:#fff
     style Config fill:#059669,stroke:#fff,stroke-width:2px,color:#fff
+    style Prompt fill:#059669,stroke:#fff,stroke-width:2px,color:#fff
     style UI fill:#9333EA,stroke:#fff,stroke-width:2px,color:#fff
     style AI fill:#0EA5E9,stroke:#fff,stroke-width:2px,color:#fff
-    style BG fill:#db2777,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
 ---
@@ -221,7 +228,7 @@ To run this project locally, ensure you have **Node.js (v18+)** installed.
    ```
 
 3. **Configure Environment Variables:**
-   Create a `.env` file in the root directory and add the following keys. You will need to obtain these from your respective EmailJS and Groq dashboards:
+   Create a `.env` file in the root directory and add the following keys from your EmailJS and Groq dashboards:
 
    | Variable | Description |
    |----------|-------------|
@@ -256,18 +263,16 @@ To deploy to Vercel via CLI:
 npm install -g vercel
 vercel --prod
 ```
-*Note: Make sure to add your EmailJS environment variables to your Vercel Project Settings before deploying!*
+*Note: Make sure to add both your EmailJS and Groq (`VITE_GROQ_API_KEY`) environment variables in your Vercel Project Settings before deploying.*
 
 ---
 
 ## **Recent Updates**
 
-This project is actively maintained to ensure it remains cutting-edge and highly performant. Some recent additions and optimizations include:
-
-- **Enhanced Micro-interactions**: The navigation active states now feature bold highlights, and CTA buttons (like "View Resume") have been polished with a custom sweep/shine CSS hover animation for a premium feel.
-- **GSAP & CSS Synergy**: Resolved animation conflicts to ensure GSAP's scroll timelines and Tailwind's CSS transitions work in perfect harmony.
-- **Optimized Lazy Loading**: Consolidated React `Suspense` boundaries in the main `App.jsx` orchestration layer to prevent jarring multiple loading spinners, providing a seamless initial load experience.
-- **Build Optimization**: Vite and Rollup configurations have been tuned with custom manual chunking for lightning-fast Vercel production deployments.
+- **10s Recruiter Brief & Resume Access:** Added a quick recruiter overview modal in the Hero section alongside dedicated `Resume` view buttons in the desktop and mobile navigation bars.
+- **Unified UI & Motion Consistency:** Standardized border radii across cards, modals (`rounded-xl`), and buttons (`rounded-lg` / `rounded-md`), aligned project card heights across slider views, and added diagonal shimmer hover states to primary and project CTAs.
+- **Contact & AI Chatbot Improvements:** Added one-click email copying in the Contact section, added 4 quick-question chips in `AiChatbot`, and synchronized `chatbotPrompt.js` with current skills, projects (including `EventHive` and `Orvella`), competitive programming ratings, and humanized answers.
+- **Custom Signature Branding & Build Tuning:** Updated the header/footer `BrandLogo` mark and configured manual Rollup chunking in `vite.config.js` for fast production builds.
 
 ---
 
@@ -280,10 +285,10 @@ This project is strictly **NOT open source**. Please refer to the [LICENSE](./LI
 ## **Author**
 
 **Siratim Mustakim Chowdhury**  
-*Full Stack Web & Android Developer | MERN Stack Specialist*  
-🎓 *BSc in Computer Science & Engineering, Leading University, Sylhet*
+*Full Stack Developer (MERN, Next.js, TypeScript, PostgreSQL) | AI/ML & SQA Enthusiast*  
+B.Sc. in Computer Science & Engineering, Leading University, Sylhet (2025)
 
-Feel free to reach out for collaborations or inquiries:
+Feel free to reach out for collaborations or opportunities:
 
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chysiratimmustakim@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siratim-mustakim-chowdhury)
@@ -292,5 +297,5 @@ Feel free to reach out for collaborations or inquiries:
 ---
 
 <div align="center">
-  <b>If you found this project helpful or inspiring, consider leaving a ⭐ on the repository!</b>
+  <b>If you found this project helpful or inspiring, consider leaving a star on the repository!</b>
 </div>

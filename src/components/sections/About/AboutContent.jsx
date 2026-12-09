@@ -31,8 +31,8 @@ export default function AboutContent() {
 
       <motion.div className="space-y-4 text-slate-700 dark:text-slate-300 font-medium text-sm leading-[1.9] text-justify tracking-tight" {...fade(0.2)}>
         <p>
-          I recently graduated with a B.Sc. in Computer Science and Engineering from{' '}
-          <span className="text-slate-900 dark:text-white font-bold">Leading University, Sylhet</span>, focusing on scalable, secure, and user-friendly applications. I have a strong foundation in{' '}
+          I am a Computer Science and Engineering graduate from{' '}
+          <span className="text-slate-900 dark:text-white font-bold">Leading University, Sylhet</span>, focused on building scalable, secure, and user-friendly applications. I have a strong foundation in{' '}
           <span className="text-slate-900 dark:text-white font-bold">JavaScript, TypeScript, and Java</span>, specializing in the{' '}
           <span className="text-slate-900 dark:text-white font-bold">MERN stack</span>, Next.js, PostgreSQL, SQL, and REST APIs.
         </p>
