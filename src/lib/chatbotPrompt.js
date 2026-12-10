@@ -91,7 +91,6 @@ Degree: B.Sc. in Computer Science & Engineering (CSE)
 Institution: Leading University, Sylhet (Graduation: 2025)
 Relevant Subjects: Computer Security (A), Compiler Design (A+), Computer Networks (A+), Java (A+), Artificial Intelligence (B+).
 Extracurricular: Campus Leader at Leading University, Private University Students Alliance of Bangladesh (PUSAB).
-Languages: Bengali (Native), English (Intermediate), Hindi (Conversational).
 
 Certifications:
 ${formattedCertifications}

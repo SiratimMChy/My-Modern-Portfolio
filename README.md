@@ -40,6 +40,7 @@ Welcome to my portfolio! I built this site to present my full-stack development 
 - **Hero & View Resume Actions:** Typewriter role showcase, `Get In Touch` and `10s Brief` CTAs, plus direct `Resume` preview links in the navbar.
 - **AI Assistant Chatbot:** Real-time Groq-powered Q&A (`openai/gpt-oss-120b`) with quick-question chips and a grounded system prompt (`src/lib/chatbotPrompt.js`).
 - **Contact Form & One-Click Copy:** Working EmailJS contact form (`@emailjs/browser`) paired with instant one-click email copying.
+- **SEO & Performance Tuning:** Open Graph/Twitter meta tags, `Person` JSON-LD schema, `robots.txt`, `sitemap.xml`, Hero LCP image preload, and lazy-loaded media.
 - **Lazy-Loaded Sections:** Route-level section code splitting with React `lazy` and `Suspense` plus manual Vite chunking.
 
 ---
@@ -273,6 +274,8 @@ vercel --prod
 - **Unified UI & Motion Consistency:** Standardized border radii across cards, modals (`rounded-xl`), and buttons (`rounded-lg` / `rounded-md`), aligned project card heights across slider views, and added diagonal shimmer hover states to primary and project CTAs.
 - **Contact & AI Chatbot Improvements:** Added one-click email copying in the Contact section, added 4 quick-question chips in `AiChatbot`, and synchronized `chatbotPrompt.js` with current skills, projects (including `EventHive` and `Orvella`), competitive programming ratings, and humanized answers.
 - **Custom Signature Branding & Build Tuning:** Updated the header/footer `BrandLogo` mark and configured manual Rollup chunking in `vite.config.js` for fast production builds.
+- **QA & Testing Showcase:** Added a full-width `Software Testing & QA` category (`Manual`, `Functional`, `API`, `Negative`, and `Regression Testing`) in Skills, Postman API/validation testing highlights to `EventHive` and `Hemovia`, and updated resume links to the latest Full Stack Developer CV.
+- **SEO & Load Optimization:** Added structured metadata (`Open Graph`, `Twitter Card`, `Person` JSON-LD, `robots.txt`, `sitemap.xml`, Google Search Console verification) and optimized font and image loading.
 
 ---
 
