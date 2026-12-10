@@ -88,7 +88,7 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
           {/* Mobile Resume + menu button */}
           <div className="-mr-2 flex items-center gap-2 xl:hidden">
             <a
-              href="/SIRATIM MUSTAKIM CHOWDHURY_MERN Stack Developer.pdf"
+              href="/SIRATIM_MUSTAKIM_CHOWDHURY_Full Stack Developer.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="h-9 bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 shadow-sm shadow-sky-500/20 text-white px-3 rounded-md text-xs font-medium transition-colors inline-flex items-center gap-1.5"

@@ -17,7 +17,7 @@ import { FaLinkedin, FaGithub } from 'react-icons/fa'
 import { Button } from '../../ui/button'
 
 const EMAIL = 'chysiratimmustakim@gmail.com'
-const RESUME_URL = '/SIRATIM MUSTAKIM CHOWDHURY_MERN Stack Developer.pdf'
+const RESUME_URL = '/SIRATIM_MUSTAKIM_CHOWDHURY_Full Stack Developer.pdf'
 
 const BRIEF_CARDS = [
   {

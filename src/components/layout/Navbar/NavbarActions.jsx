@@ -16,7 +16,7 @@ const NavbarActions = ({ darkMode, toggleDarkMode }) => {
       </button>
 
       <a
-        href="/SIRATIM MUSTAKIM CHOWDHURY_MERN Stack Developer.pdf"
+        href="/SIRATIM_MUSTAKIM_CHOWDHURY_Full Stack Developer.pdf"
         target="_blank"
         rel="noopener noreferrer"
         className="h-9 bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 shadow-sm shadow-sky-500/20 hover:shadow-sky-500/30 text-white px-4 rounded-md text-sm font-medium transition-colors inline-flex items-center gap-2 hover:scale-105 transform duration-200"
