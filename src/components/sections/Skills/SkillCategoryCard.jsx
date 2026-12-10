@@ -45,7 +45,7 @@ const chipVariants = {
 export default function SkillCategoryCard({ cat }) {
   return (
     <motion.div
-      className="group skill-card"
+      className={`group skill-card ${cat.fullWidth ? 'md:col-span-2' : ''}`}
       variants={cardVariants}
       whileHover={{ 
         y: -3,
@@ -99,7 +99,7 @@ export default function SkillCategoryCard({ cat }) {
 
         <CardContent className="p-6 pt-4">
           <motion.div 
-            className="grid grid-cols-3 gap-2.5 relative z-10"
+            className={`grid gap-2.5 relative z-10 ${cat.fullWidth ? 'grid-cols-3 sm:grid-cols-5' : 'grid-cols-3'}`}
             variants={containerVariants}
             initial="hidden"
             whileInView="visible"

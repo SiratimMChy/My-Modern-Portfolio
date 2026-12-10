@@ -12,6 +12,7 @@ export const PROJECTS = [
       'JWT',
       'bcryptjs',
       'tsup',
+      'Postman',
     ],
     description:
       'EventHive is a backend REST API built for managing community events and ticket bookings. Designed with TypeScript, Express, and PostgreSQL, it enables organizers to create events and manage seat capacities while attendees can search listings, book tickets, view their booking history, and cancel upcoming reservations.',
@@ -24,6 +25,7 @@ export const PROJECTS = [
       'Event Search & Details',
       'Booking History & Cancellation',
       'Auto Seat Capacity Sync',
+      'Postman API & Validation Testing',
     ],
     challenges: [
       'Recalculating available seats on total seat updates',
@@ -140,8 +142,8 @@ export const PROJECTS = [
     tech: ['React', 'Node.js', 'MongoDB', 'Stripe', 'Express.js', 'Tailwind CSS'],
     description: 'Hemovia is a MERN-based blood donation management platform designed to connect donors, volunteers, and administrators efficiently. It enables donor registration, blood request creation, tracking, and quick donor search by blood group and location.',
     shortDesc: 'MERN-based blood donation platform with Stripe integration and location-based donor search.',
-    features: ['Donor Management', 'Request Tracking', 'Stripe Integration', 'Location Search'],
-    challenges: ['Multi-role dashboard management', 'Fast donor search implementation', 'Secure Stripe payment integration'],
+    features: ['Donor Management', 'Request Tracking', 'Stripe Integration', 'Location Search', 'Workflow & API Testing'],
+    challenges: ['Multi-role dashboard management', 'Fast donor search implementation', 'Secure Stripe payment integration', 'Negative testing for invalid access & duplicate registration'],
     futureImprovements: ['Real-time emergency notifications', 'Location-based donor matching', 'Donor history & analytics'],
     liveLink: 'https://blooddonation-f6367.web.app',
     githubLink: {

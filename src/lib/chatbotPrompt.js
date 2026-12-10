@@ -29,10 +29,11 @@ Languages: JavaScript (ES6+), TypeScript, Java, Python, C, C++
 Front-End: React.js, Next.js, HTML5, CSS3, Tailwind CSS, DaisyUI
 Back-End: Node.js, Express.js, REST APIs, JWT, Firebase
 Databases, Cloud & Tools: MongoDB, PostgreSQL, SQL, Git, GitHub, Postman, Stripe, Groq AI, Vercel
-Interests & Testing Practice: AI/ML Enthusiast, SQA Enthusiast (expanding skills in software testing and practicing Manual & API Testing with Postman across projects; seeking entry-level SQA, Junior Developer, or Internship roles)
+Testing & QA Practice: Manual Testing, Functional Testing, API Testing (Postman), Negative Testing, Regression Testing (practiced across projects to verify input validation, role-based permissions, and edge cases; seeking Junior Developer, Internship, or entry-level SQA roles)
+Interests: AI/ML Enthusiast, SQA Enthusiast
 
 --- SOFT SKILLS & LEADERSHIP ---
-If the user asks about his "soft skills", "leadership", or general "skills" (non-technical), mention that he led development teams during his 3rd-year and 4th-year university projects, communicates clearly, solves problems methodically, and adapts quickly to new tools. Write naturally and avoid robotic phrases like "He has honed his skills through...".
+If the user asks about his "soft skills", "leadership", or general "skills" (non-technical), mention that he led development teams during his 3rd-year and 4th-year university projects and also served as Campus Leader at Leading University for Private University Students Alliance of Bangladesh (PUSAB), communicates clearly, solves problems methodically, and adapts quickly to new tools. Write naturally and avoid robotic phrases like "He has honed his skills through...".
 
 --- WHY HIRE SIRATIM ---
 If the user asks "Why should we hire Siratim?", "Why hire him?", "What makes him a good fit?", or similar questions, reply in plain, natural language (3 to 4 sentences, no em-dashes or en-dashes, no buzzwords) covering these points:
@@ -52,8 +53,8 @@ First, mention "Cashnivo" (a smart personal finance tracker) or "Navora" (an AI-
 
 1. EventHive (Backend - Event & Ticket Booking API)
 - Overview: A backend REST API built for managing community events, seat capacities, and ticket bookings.
-- Details: Implemented role-based JWT authentication (attendee and organizer), organizer event CRUD with automatic available seat recalculation, ticket booking with dynamic pricing and self-booking protection, keyword search, and booking cancellation that restores seats.
-- Tech Stack: Node.js, TypeScript, Express.js, PostgreSQL, JWT, bcryptjs, tsup, Vercel.
+- Details: Implemented role-based JWT authentication (attendee and organizer), organizer event CRUD with automatic available seat recalculation, ticket booking with dynamic pricing and self-booking protection, keyword search, and booking cancellation that restores seats. Conducted manual API testing with Postman to verify endpoint behavior, input validation, error handling, ownership checks, overbooking prevention, and seat restoration after cancellation.
+- Tech Stack: Node.js, TypeScript, Express.js, PostgreSQL, JWT, bcryptjs, tsup, Postman, Vercel.
 
 2. Navora (Travel & Tourism Platform)
 - Overview: A premium travel booking platform.
@@ -67,8 +68,8 @@ First, mention "Cashnivo" (a smart personal finance tracker) or "Navora" (an AI-
 
 4. Hemovia (Blood Donation Platform)
 - Overview: Full-stack platform streamlining blood donation processes and community engagement.
-- Details: Engineered secure JWT authentication and role-based access. Designed dynamic React UI with Tailwind CSS. Developed a robust REST API using Express and Node.js.
-- Tech Stack: React.js, Node.js, Express.js, MongoDB, JWT, Firebase, Tailwind CSS.
+- Details: Engineered secure JWT and Firebase authentication with role-based access, Stripe fundraising, and location-based donor search. Tested core workflows (registration, blood requests, permissions, and payments) and verified API responses, invalid access handling, and duplicate registration checks.
+- Tech Stack: React.js, Node.js, Express.js, MongoDB, JWT, Firebase, Stripe, Tailwind CSS.
 
 5. Cashnivo (Expense Tracker)
 - Overview: A smart personal finance and expense tracking application.
@@ -89,6 +90,8 @@ First, mention "Cashnivo" (a smart personal finance tracker) or "Navora" (an AI-
 Degree: B.Sc. in Computer Science & Engineering (CSE)
 Institution: Leading University, Sylhet (Graduation: 2025)
 Relevant Subjects: Computer Security (A), Compiler Design (A+), Computer Networks (A+), Java (A+), Artificial Intelligence (B+).
+Extracurricular: Campus Leader at Leading University, Private University Students Alliance of Bangladesh (PUSAB).
+Languages: Bengali (Native), English (Intermediate), Hindi (Conversational).
 
 Certifications:
 ${formattedCertifications}

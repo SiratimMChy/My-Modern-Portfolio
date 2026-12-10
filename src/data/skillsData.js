@@ -52,4 +52,17 @@ export const CATEGORIES = [
       { name: 'Groq AI', icon: 'bx-brain',       color: '#f55036' },
     ],
   },
+  {
+    title: 'Software Testing & QA',
+    icon: 'bx-check-shield',
+    color: '#a3e635',
+    fullWidth: true,
+    skills: [
+      { name: 'Manual Testing',     icon: 'bx-check-double', color: '#a3e635' },
+      { name: 'Functional Testing', icon: 'bx-list-check',   color: '#38bdf8' },
+      { name: 'API Testing',        icon: 'postman',         color: '#FF6C37', reactIcon: true },
+      { name: 'Negative Testing',   icon: 'bx-bug',          color: '#f472b6' },
+      { name: 'Regression Testing', icon: 'bx-refresh',      color: '#818cf8' },
+    ],
+  },
 ]
