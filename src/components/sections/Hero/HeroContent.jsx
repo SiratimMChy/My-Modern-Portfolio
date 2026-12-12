@@ -76,13 +76,13 @@ export default function HeroContent() {
       </motion.p>
 
       <motion.div
-        className="flex flex-wrap gap-3 justify-center lg:justify-start"
+        className="grid grid-cols-2 gap-2.5 sm:gap-3 w-full max-w-[340px] mx-auto lg:mx-0 sm:flex sm:w-auto sm:max-w-none sm:justify-center lg:justify-start"
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.7 }}
       >
-        <ModernButton variant="gradient" className="group relative overflow-hidden w-[156px]" asChild>
-          <a href="#contact" className="gap-2">
+        <ModernButton variant="gradient" className="group relative overflow-hidden w-full sm:w-[156px] px-3 sm:px-6 text-xs sm:text-sm" asChild>
+          <a href="#contact" className="gap-1.5 sm:gap-2">
             <span className="absolute inset-0 translate-x-[-110%] group-hover:translate-x-[110%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-[-20deg]" />
             <i className="bx bx-send text-base relative z-10 group-hover:translate-x-0.5 transition-transform duration-200" />
             <span className="relative z-10 gap-2 flex items-center">Get In Touch</span>
@@ -93,7 +93,7 @@ export default function HeroContent() {
           type="button"
           variant="outline"
           onClick={() => setShowBrief(true)}
-          className="group relative overflow-hidden hover:bg-transparent dark:hover:bg-transparent w-[156px] gap-2"
+          className="group relative overflow-hidden hover:bg-transparent dark:hover:bg-transparent w-full sm:w-[156px] px-3 sm:px-6 text-xs sm:text-sm gap-1.5 sm:gap-2"
         >
           <span className="absolute inset-0 translate-x-[-110%] group-hover:translate-x-[110%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-[-20deg]" />
           <Zap className="w-4 h-4 text-sky-500 dark:text-sky-400 relative z-10" />
