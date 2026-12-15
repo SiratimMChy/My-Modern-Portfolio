@@ -8,19 +8,14 @@ export const EXP = [
     location: 'Sylhet, Bangladesh · Hybrid',
     icon: 'bx-code-block',
     color: '#38bdf8',
-    project: {
-      name: 'Bill Payment Statement Manager',
-      desc: 'A browser-based logistics and bill payment management system built for Javed Paribahan, supporting multi-company operations, automated billing, and real-time data tracking.',
-    },
-    summary: 'Designed and deployed a browser-based Transportation Management System to digitize logistics operations, automate billing, and replace manual record-keeping.',
+    project: null,
+    summary: 'Designed and deployed the Bill Payment Statement Manager, a browser-based system to digitize logistics operations, automate multi-company billing, and replace manual record-keeping.',
     resp: [
-      'Developed a browser-based system to digitize logistics transactions and automate billing.',
-      'Designed a single-file, zero-dependency web app using HTML, CSS, and JavaScript.',
-      'Implemented multi-company transaction tracking with dynamic forms for delivery records.',
-      'Integrated Google Sheets via Apps Script for real-time sync and Excel export with SheetJS.',
-      'Delivered fully responsive system with auto-save, validation, and real-time calculations.',
+      'Built a responsive, single-file billing SPA using HTML5, CSS3, and JavaScript to digitize manual operations.',
+      'Implemented multi-company delivery tracking, automated billing, input validation, and auto-save.',
+      'Integrated Google Sheets (Apps Script) for real-time sync and SheetJS for Excel exports.',
     ],
-    tech: ['JavaScript', 'HTML5', 'CSS', 'Google Sheets', 'Apps Script', 'SheetJS', 'Data Management'],
+    tech: ['JavaScript', 'HTML5', 'CSS', 'Google Sheets', 'Apps Script', 'SheetJS'],
   },
   {
     role: 'Director of Finance And Administration',
@@ -34,23 +29,10 @@ export const EXP = [
     project: null,
     summary: 'Managed branch financial operations, administration, reporting, compliance, and staff supervision to ensure smooth daily performance while supporting management decisions through accurate financial analysis.',
     resp: [
-      'Managed daily branch financial operations, balancing transactions and cash flow.',
-      'Prepared accurate financial reports, statements, and regulatory compliance documents.',
-      'Supervised employee attendance, discipline, productivity, and administrative performance standards.',
-      'Reviewed account openings, customer transactions, and operational team reports.',
-      'Supported management decisions through financial analysis and performance reporting.'
+      'Managed daily branch transactions, cash flow, account openings, and operational reviews.',
+      'Prepared financial reports, compliance documents, and analysis to support management decisions.',
+      'Supervised branch staff attendance, discipline, and daily administrative performance.',
     ],
-    tech: [
-      'Financial Management',
-      'Financial Reporting',
-      'Financial Analysis',
-      'Cost Control',
-      'Cash Flow Management',
-      'Banking Operations',
-      'Branch Administration',
-      'Staff Supervision',
-      'Compliance',
-      'Operations Management'
-    ],
+    tech: [],
   },
 ]

@@ -30,7 +30,7 @@ export default function ProjectCard({ project, onClick }) {
       whileHover={{ y: -4, transition: { duration: 0.2 } }}
     >
       <Card className="group w-full flex-1 relative rounded-xl overflow-hidden bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 flex flex-col transition-colors hover:border-slate-300 dark:hover:border-slate-700">
-        <div className="relative flex-shrink-0 overflow-hidden h-52 w-full bg-[#EBE8E0] dark:bg-slate-900">
+        <div className="relative flex-shrink-0 overflow-hidden h-36 sm:h-52 w-full bg-[#EBE8E0] dark:bg-slate-900">
           <img
             src={project.image}
             alt={project.name}
@@ -46,8 +46,8 @@ export default function ProjectCard({ project, onClick }) {
           </div>
         </div>
 
-        <CardContent className="flex flex-col flex-1 px-6 py-5">
-          <div className="mb-3">
+        <CardContent className="flex flex-col flex-1 px-4 py-3 sm:px-6 sm:py-5">
+          <div className="mb-1.5 sm:mb-3">
             <div className="flex items-start justify-between gap-2">
               <h3 className="text-sm font-black leading-tight text-slate-900 dark:text-white">
                 <button
@@ -72,11 +72,11 @@ export default function ProjectCard({ project, onClick }) {
               style={{ background: project.color }}
             />
           </div>
-          <p className="mb-4 text-xs leading-relaxed text-slate-500 dark:text-slate-400 line-clamp-3">
+          <p className="mb-2 sm:mb-4 text-xs leading-relaxed text-slate-500 dark:text-slate-400 line-clamp-2 sm:line-clamp-3">
             {project.shortDesc}
           </p>
 
-          <div className="flex flex-wrap gap-1.5 mb-4 min-h-[44px]">
+          <div className="flex flex-wrap gap-1.5 mb-2 sm:mb-4 min-h-0 sm:min-h-[44px]">
             {project.features.slice(0, 3).map((f) => (
               <span
                 key={f}

@@ -52,7 +52,7 @@ const ProjectDetail = ({ project, onClose }) => {
 
   return (
     <motion.div
-      className="fixed inset-0 bg-black/60 backdrop-blur-md flex items-center justify-center p-4 z-50"
+      className="fixed inset-0 bg-black/60 backdrop-blur-md flex items-center justify-center p-3 sm:p-4 z-[60]"
       onClick={onClose}
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
@@ -61,7 +61,8 @@ const ProjectDetail = ({ project, onClose }) => {
       data-lenis-prevent
     >
       <motion.div
-        className="bg-background max-w-6xl w-full max-h-[95vh] overflow-y-auto shadow-2xl border border-border rounded-xl"
+        className="bg-background max-w-6xl w-full max-h-[calc(100dvh-1.5rem)] sm:max-h-[90dvh] overflow-y-auto overscroll-contain touch-pan-y shadow-2xl border border-border rounded-xl"
+        style={{ WebkitOverflowScrolling: 'touch' }}
         onClick={(e) => e.stopPropagation()}
         variants={containerVariants}
         initial="hidden"

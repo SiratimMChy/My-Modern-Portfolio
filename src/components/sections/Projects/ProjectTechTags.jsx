@@ -13,7 +13,7 @@ export default function ProjectTechTags({ tech }) {
   if (!tech || tech.length === 0) return null;
 
   return (
-    <div className="flex flex-wrap gap-1 mb-4 min-h-[44px]">
+    <div className="flex flex-wrap gap-1 mb-2.5 sm:mb-4 min-h-0 sm:min-h-[44px]">
       {tech.slice(0, 3).map((t, index) => {
         const config = getTechConfig(t)
         const icon = config.icon

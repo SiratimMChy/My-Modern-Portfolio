@@ -118,7 +118,7 @@ export default function Projects() {
                 '--swiper-navigation-color': '#38bdf8',
                 '--swiper-navigation-size': '14px',
               }}
-              className="px-2 pt-6 pb-6 [&_.swiper-wrapper]:!items-stretch [&_.swiper-slide]:!h-auto [&_.swiper-slide]:!flex [&_.swiper-pagination]:!relative [&_.swiper-pagination]:!mt-6 sm:[&_.swiper-pagination]:!mt-8 [&_.swiper-button-next]:!right-2.5 [&_.swiper-button-prev]:!left-2.5"
+              className="-mx-4 px-5 sm:mx-0 sm:px-2 pt-6 pb-6 [&_.swiper-wrapper]:!items-stretch [&_.swiper-slide]:!h-auto [&_.swiper-slide]:!flex [&_.swiper-pagination]:!relative [&_.swiper-pagination]:!mt-6 sm:[&_.swiper-pagination]:!mt-8 [&_.swiper-button-next]:!right-0.5 sm:[&_.swiper-button-next]:!right-2.5 [&_.swiper-button-prev]:!left-0.5 sm:[&_.swiper-button-prev]:!left-2.5"
             >
               {filtered.map((project) => (
                 <SwiperSlide key={project.id} className="!h-auto !flex">

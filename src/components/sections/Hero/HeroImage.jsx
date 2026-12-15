@@ -53,7 +53,7 @@ export default function HeroImage() {
           <img
             src="/profile-image.jpg"
             alt="Siratim Mustakim Chowdhury"
-            fetchPriority="high"
+            fetchpriority="high"
             decoding="async"
             className="w-full aspect-[3/4] object-cover"
             style={{ objectPosition: '50% 10%' }}
