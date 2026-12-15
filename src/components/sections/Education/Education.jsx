@@ -16,7 +16,7 @@ export default function Education() {
       <div className="pointer-events-none absolute -bottom-32 -left-32 w-[400px] h-[400px] rounded-full bg-indigo-200/25 dark:bg-indigo-700/8 blur-[100px]" />
       <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-indigo-400/25 to-transparent" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-12 lg:px-20">
 
         
         <motion.div

@@ -33,7 +33,7 @@ export default function Projects() {
       <div className="pointer-events-none absolute -bottom-32 -left-32 w-[400px] h-[400px] rounded-full bg-violet-200/25 dark:bg-violet-700/8 blur-[100px]" />
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-sky-400/25 to-transparent" />
 
-      <div className="relative z-10 px-6 mx-auto max-w-7xl sm:px-12 lg:px-20">
+      <div className="relative z-10 px-4 mx-auto max-w-7xl sm:px-12 lg:px-20">
 
         
         <motion.div className="flex flex-col items-center mb-6 sm:mb-10 text-center"

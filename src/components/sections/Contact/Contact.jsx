@@ -35,7 +35,7 @@ export default function Contact() {
       <div className="pointer-events-none absolute -bottom-32 -right-32 w-[400px] h-[400px] rounded-full bg-violet-200/25 dark:bg-violet-700/8 blur-[100px]" />
       <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-sky-400/25 to-transparent" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-12 lg:px-20">
 
         
         <motion.div className="flex flex-col items-center text-center mb-6 sm:mb-10" {...fade(0)}>

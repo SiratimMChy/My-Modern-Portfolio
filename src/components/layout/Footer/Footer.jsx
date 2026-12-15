@@ -16,10 +16,10 @@ export default function Footer() {
 
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-sky-400/25 to-transparent" />
 
-      <div className="relative flex flex-col items-center gap-5 sm:gap-6 px-6 py-6 sm:py-8 mx-auto max-w-7xl sm:px-12 lg:px-20">
+      <div className="relative flex flex-col items-center gap-5 sm:gap-6 px-4 py-6 sm:py-8 mx-auto max-w-7xl sm:px-12 lg:px-20">
         
         <motion.div
-          className="absolute bottom-2 right-6 sm:right-12 lg:right-20"
+          className="absolute bottom-2 right-4 sm:right-12 lg:right-20"
           initial={{ opacity: 0, scale: 0.8 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}

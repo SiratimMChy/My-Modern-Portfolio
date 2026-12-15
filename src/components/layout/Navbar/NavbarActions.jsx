@@ -5,13 +5,15 @@ const NavbarActions = ({ darkMode, toggleDarkMode }) => {
   return (
     <div className="hidden xl:flex items-center gap-4">
       <button
+        type="button"
         onClick={toggleDarkMode}
-        className="h-9 w-9 inline-flex items-center justify-center rounded-lg text-gray-500 hover:text-blue-600 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors border border-transparent dark:border-gray-700"
+        aria-label={darkMode ? 'Switch to light mode' : 'Switch to dark mode'}
+        className="h-9 w-9 inline-flex items-center justify-center rounded-full border border-slate-200 dark:border-slate-700/70 bg-slate-100/70 dark:bg-slate-800/70 hover:border-sky-500/40 transition-all duration-300 active:scale-95"
       >
         {darkMode ? (
-          <Sun className="h-5 w-5 text-yellow-500" />
+          <Sun className="h-4 w-4 text-amber-400" />
         ) : (
-          <Moon className="h-5 w-5 text-gray-600" />
+          <Moon className="h-4 w-4 text-sky-600" />
         )}
       </button>
 

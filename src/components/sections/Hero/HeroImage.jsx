@@ -41,7 +41,7 @@ export default function HeroImage() {
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.9, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
     >
-      <div className="relative w-[260px] sm:w-[300px] lg:w-[340px] max-[360px]:scale-[0.8] max-[360px]:origin-center transition-transform duration-300">
+      <div className="relative w-[260px] sm:w-[300px] lg:w-[340px] lg:mr-10 max-[360px]:scale-[0.8] max-[360px]:origin-center transition-transform duration-300">
 
         <motion.div
           className="relative rounded-xl overflow-hidden shadow-2xl"

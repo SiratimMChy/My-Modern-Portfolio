@@ -8,7 +8,7 @@ export default function Certifications() {
       <div className="pointer-events-none absolute -top-40 -left-40 w-96 h-96 rounded-full bg-pink-200/20 dark:bg-pink-600/5 blur-[100px]" />
       <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-pink-400/20 to-transparent" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-12 lg:px-20">
         
         <motion.div className="flex flex-col items-center text-center mb-8 sm:mb-12"
           initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
