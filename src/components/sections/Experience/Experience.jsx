@@ -42,7 +42,7 @@ function ExperienceCard({ exp, i }) {
         </div>
 
         
-        <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mb-4">{exp.summary}</p>
+        <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-4">{exp.summary}</p>
 
         
         {exp.project && (
@@ -60,7 +60,7 @@ function ExperienceCard({ exp, i }) {
         <ul className="space-y-1.5 mb-4">
           {exp.resp.map((r, j) => (
             <motion.li key={j}
-              className="flex items-start gap-2 text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed"
+              className="flex items-start gap-2 text-[11px] text-slate-600 dark:text-slate-300 leading-relaxed"
               initial={{ opacity: 0, x: -8 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
@@ -112,7 +112,7 @@ export default function Experience() {
           <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900 dark:text-white"
             style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
             Work{' '}
-            <span className='bg-gradient-to-r from-sky-400 to-indigo-400 bg-clip-text text-transparent'>
+            <span className='bg-gradient-to-r from-sky-500 to-indigo-500 bg-clip-text text-transparent'>
               Experience
             </span>
           </h2>

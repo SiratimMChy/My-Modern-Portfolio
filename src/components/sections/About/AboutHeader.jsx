@@ -16,7 +16,7 @@ export default function AboutHeader() {
       </span>
       <h2 className="text-3xl sm:text-4xl font-black tracking-tight leading-[1.05] text-slate-900 dark:text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
         Who Am{' '}
-        <span className='bg-gradient-to-r from-indigo-400 to-sky-400 bg-clip-text text-transparent'>I</span>
+        <span className='bg-gradient-to-r from-sky-500 to-indigo-500 bg-clip-text text-transparent'>I</span>
       </h2>
       <div className="mt-4 w-12 h-[3px] rounded-full" style={{ background: 'linear-gradient(90deg,#818cf8,#38bdf8)' }} />
     </motion.div>

@@ -72,7 +72,7 @@ export default function ProjectCard({ project, onClick }) {
               style={{ background: project.color }}
             />
           </div>
-          <p className="mb-2 sm:mb-4 text-xs leading-relaxed text-slate-500 dark:text-slate-400 line-clamp-2 sm:line-clamp-3">
+          <p className="mb-2 sm:mb-4 text-xs leading-relaxed text-slate-600 dark:text-slate-300 line-clamp-2 sm:line-clamp-3">
             {project.shortDesc}
           </p>
 

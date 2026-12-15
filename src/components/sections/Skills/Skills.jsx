@@ -136,7 +136,7 @@ export default function Skills() {
             style={{ fontFamily: "'Space Grotesk', sans-serif" }}
           >
             Skills &amp;{' '}
-            <span className="bg-gradient-to-r from-sky-400 to-indigo-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-sky-500 to-indigo-500 bg-clip-text text-transparent">
               Expertise
             </span>
           </h2>

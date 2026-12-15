@@ -19,7 +19,7 @@ export default function Certifications() {
           <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900 dark:text-white"
             style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
             Licenses &{' '}
-            <span className='bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent'>
+            <span className='bg-gradient-to-r from-sky-500 to-indigo-500 bg-clip-text text-transparent'>
               Certifications
             </span>
           </h2>

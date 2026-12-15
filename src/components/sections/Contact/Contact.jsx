@@ -53,7 +53,7 @@ export default function Contact() {
             viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.15 }}
           >
             Contact{' '}
-            <span className='bg-gradient-to-r from-sky-400 to-indigo-400 bg-clip-text text-transparent'>
+            <span className='bg-gradient-to-r from-sky-500 to-indigo-500 bg-clip-text text-transparent'>
               Me
             </span>
           </motion.h2>

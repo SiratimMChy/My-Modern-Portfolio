@@ -44,7 +44,7 @@ export default function HeroContent() {
             <span className="block text-[clamp(2.4rem,5.5vw,4rem)] text-slate-900 dark:text-white">
               Siratim Mustakim
             </span>
-            <span className="block text-[clamp(2.4rem,5.5vw,4rem)] pb-4 -mb-4 bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-400 bg-clip-text text-transparent">
+            <span className="block text-[clamp(2.4rem,5.5vw,4rem)] pb-4 -mb-4 bg-gradient-to-r from-sky-500 to-indigo-500 bg-clip-text text-transparent">
               Chowdhury
             </span>
           </h1>
@@ -64,15 +64,16 @@ export default function HeroContent() {
       </motion.div>
 
       <motion.p
-        className="text-slate-500 dark:text-slate-500 text-sm leading-[1.9] max-w-[480px] mx-auto lg:mx-0"
+        className="text-slate-600 dark:text-slate-300 text-sm leading-[1.9] max-w-[480px] mx-auto lg:mx-0"
         initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.6 }}
       >
         Full Stack Developer skilled in the{' '}
-        <span className="text-slate-700 dark:text-slate-300 font-medium">MERN stack, Next.js, TypeScript, PostgreSQL, and Java</span>, as well as an{' '}
-        <span className="text-slate-700 dark:text-slate-300 font-medium">AI/ML and SQA Enthusiast</span>.
-        As a Computer Science graduate, I build scalable, secure, and AI-powered user-friendly applications that solve real-world problems.
+        <span className="text-slate-900 dark:text-white font-semibold">MERN stack, Next.js, TypeScript, PostgreSQL, and Java</span>, as well as an{' '}
+        <span className="text-slate-900 dark:text-white font-semibold">AI/ML and SQA Enthusiast</span>.
+        As a <span className="text-slate-900 dark:text-white font-semibold">Computer Science graduate</span>, I build scalable, secure, and{' '}
+        <span className="whitespace-nowrap">AI-powered</span> <span className="whitespace-nowrap">user-friendly</span> applications that solve real-world problems.
       </motion.p>
 
       <motion.div

@@ -53,7 +53,7 @@ export default function Projects() {
             viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.15 }}
           >
             Featured{' '}
-            <span className='bg-gradient-to-r from-sky-400 to-indigo-400 bg-clip-text text-transparent'>
+            <span className='bg-gradient-to-r from-sky-500 to-indigo-500 bg-clip-text text-transparent'>
               Projects
             </span>
           </motion.h2>
