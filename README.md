@@ -1,4 +1,4 @@
-# Siratim Mustakim Chowdhury - Portfolio
+# Siratim Mustakim Chowdhury - Full Stack Developer Portfolio
 
 <div align="center">
 
