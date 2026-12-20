@@ -52,8 +52,8 @@ export default function AboutContent() {
         <p>
           Outside of development, I sharpen my problem-solving skills on{' '}
           <span className="text-sky-600 dark:text-sky-400 font-bold">HackerRank</span>,{' '}
-          <span className="text-violet-600 dark:text-violet-400 font-bold">Codeforces</span> (Pupil, 1202),{' '}
-          <span className="text-indigo-600 dark:text-indigo-400 font-bold">CodeChef</span> (2 Star, 1446), and{' '}
+          <span className="text-violet-600 dark:text-violet-400 font-bold">Codeforces</span> (Pupil, max rating 1232),{' '}
+          <span className="text-indigo-600 dark:text-indigo-400 font-bold">CodeChef</span> (2 Star, max rating 1446), and{' '}
           <span className="text-cyan-600 dark:text-cyan-400 font-bold">LeetCode</span>, while expanding my skills in{' '}
           <span className="text-slate-900 dark:text-white font-bold">AI/ML and SQA</span>. Currently, I am seeking{' '}
           <span className="text-slate-900 dark:text-white font-bold">Junior Developer, Internship, or entry-level SQA</span>{' '}

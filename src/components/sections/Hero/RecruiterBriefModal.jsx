@@ -55,8 +55,8 @@ const BRIEF_CARDS = [
     title: 'Problem Solving',
     accent: 'text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 border-emerald-500/20',
     items: [
-      'Codeforces: Pupil (1202)',
-      'CodeChef: 2 Star (1446)',
+      'Codeforces: Pupil (Max Rating 1232)',
+      'CodeChef: 2 Star (Max Rating 1446)',
       'Active on LeetCode & HackerRank',
     ],
   },
