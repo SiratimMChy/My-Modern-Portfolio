@@ -89,7 +89,7 @@ First, mention "Cashnivo" (a smart personal finance tracker) or "Navora" (an AI-
 --- EDUCATION & CERTIFICATIONS ---
 Degree: B.Sc. in Computer Science & Engineering (CSE)
 Institution: Leading University, Sylhet (Graduation: 2025)
-Relevant Subjects: Computer Security (A), Compiler Design (A+), Computer Networks (A+), Java (A+), Artificial Intelligence (B+).
+Relevant Subjects: Computer Security & Cryptography (A), Compiler Design & Construction (A+), Computer Networks (A+), Java Programming (A+), Object Oriented Programming / OOP (A-), Artificial Intelligence (B+).
 Extracurricular: Campus Leader at Leading University, Private University Students Alliance of Bangladesh (PUSAB).
 
 Certifications:
