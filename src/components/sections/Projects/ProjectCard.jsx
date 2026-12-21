@@ -5,6 +5,7 @@ import { Badge } from '../../ui/badge'
 import ProjectTechTags from './ProjectTechTags'
 import SourceCodeModal from './SourceCodeModal'
 import ProjectCardActions from './ProjectCardActions'
+import ProjectCardFeatures from './ProjectCardFeatures'
 
 export default function ProjectCard({ project, onClick }) {
   const [showSourceModal, setShowSourceModal] = useState(false)
@@ -66,27 +67,7 @@ export default function ProjectCard({ project, onClick }) {
             {project.shortDesc}
           </p>
 
-          <div className="flex flex-wrap gap-1.5 mb-2 sm:mb-4 min-h-0 sm:min-h-[44px]">
-            {project.features.slice(0, 3).map((f) => (
-              <span
-                key={f}
-                className="inline-flex items-center text-[9px] font-medium px-2 py-1 rounded-md h-[20px]"
-                style={{
-                  color: project.color,
-                  background: project.color + '12',
-                  border: `1px solid ${project.color}25`,
-                }}
-              >
-                {f}
-              </span>
-            ))}
-            {project.features.length > 3 && (
-              <span className="inline-flex items-center justify-center text-[9px] font-medium px-2 py-1 rounded-md border border-slate-200 dark:border-slate-800 text-slate-400 dark:text-slate-500 h-[20px]">
-                +{project.features.length - 3}
-              </span>
-            )}
-          </div>
-
+          <ProjectCardFeatures features={project.features} color={project.color} />
           <ProjectTechTags tech={project.tech} />
           <ProjectCardActions project={project} onShowSource={() => setShowSourceModal(true)} />
         </CardContent>
