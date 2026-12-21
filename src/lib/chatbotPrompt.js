@@ -1,4 +1,4 @@
-import { CERTIFICATIONS } from '../data/certificationsData';
+import { CERTIFICATIONS } from '../data/certificationsData.js';
 
 const formattedCertifications = CERTIFICATIONS.map(cert => `- ${cert.title} by ${cert.issuer} (Issued: ${cert.date})`).join('\n');
 

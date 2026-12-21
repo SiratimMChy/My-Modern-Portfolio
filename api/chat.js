@@ -1,9 +1,7 @@
 import Groq from 'groq-sdk'
 import { SYSTEM_PROMPT } from '../src/lib/chatbotPrompt.js'
 
-/**
- * Generates an AI assistant reply using Groq with the grounded portfolio prompt.
- */
+
 export async function generateChatReply(messages, apiKey) {
   if (!apiKey) {
     throw new Error('GROQ_API_KEY is not configured')
