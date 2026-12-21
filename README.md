@@ -26,7 +26,7 @@ This is my personal portfolio built with React, Vite, and Tailwind CSS. All sect
 ## Key Features
 
 - **10s Recruiter Brief & Resume Preview:** Quick modal summary covering target roles, core stack, experience, competitive programming ratings, and direct `Resume` links in the navbar.
-- **AI Assistant (`AiChatbot`):** Built with `groq-sdk` (`openai/gpt-oss-120b`), 4 starter questions, markdown rendering, and `localStorage` chat history.
+- **AI Assistant (`AiChatbot`):** Powered by a serverless `/api/chat` proxy using `groq-sdk` (`openai/gpt-oss-120b`), 4 starter questions, markdown rendering, and `localStorage` chat history.
 - **Project Showcase:** Category-filtered `Swiper` carousel (`All`, `Web`, `Backend`, `Mobile`) with project detail modals and multi-repo source links.
 - **Theme, Motion & Performance:** Light/Dark mode toggle, `Lenis` smooth scrolling, `GSAP` ScrollTrigger and `Framer Motion` transitions, lazy-loaded sections, and manual Vite chunking.
 - **Contact & SEO:** `EmailJS` contact form with one-click email copy, Open Graph / Twitter metadata, `Person` JSON-LD schema, `robots.txt`, and `sitemap.xml`.
@@ -81,7 +81,7 @@ flowchart TD
     Lib --> Chat
     UI["src/components/ui/ (Primitives)"] --> Sections
 
-    Chat -.-> Groq["Groq API (openai/gpt-oss-120b)"]
+    Chat -.-> Api["/api/chat (Serverless Proxy)"] -.-> Groq["Groq API (openai/gpt-oss-120b)"]
     Contact -.-> EmailJS["EmailJS"]
 ```
 
