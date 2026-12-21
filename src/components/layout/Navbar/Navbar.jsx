@@ -1,75 +1,20 @@
-import React, { useRef, useEffect, useState } from 'react';
-import { gsap } from 'gsap';
+import React, { useRef, useState } from 'react';
 import { Menu, X, FileText } from 'lucide-react';
-
 import Logo from './Logo';
 import DesktopMenu from './DesktopMenu';
 import NavbarActions from './NavbarActions';
 import MobileMenu from './MobileMenu';
+import { useNavbarState } from './useNavbarState';
 
 const Navbar = ({ darkMode, toggleDarkMode }) => {
   const navRef = useRef(null);
   const logoRef = useRef(null);
   const menuRef = useRef(null);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [activeSection, setActiveSection] = useState('home');
 
+  const activeSection = useNavbarState(navRef, logoRef, menuRef);
   const toggleMobileMenu = () => setIsMobileMenuOpen(!isMobileMenuOpen);
   const closeMobileMenu = () => setIsMobileMenuOpen(false);
-
-  // Scroll listener to update active section
-  useEffect(() => {
-    const handleScroll = () => {
-      const sections = document.querySelectorAll('section[id]');
-      let currentSection = 'home';
-
-      sections.forEach((section) => {
-        // Adjust the offset to trigger section change slightly before it hits the top
-        const sectionTop = section.offsetTop - 100;
-        if (window.scrollY >= sectionTop) {
-          currentSection = section.getAttribute('id');
-        }
-      });
-
-      setActiveSection(currentSection);
-    };
-
-    window.addEventListener('scroll', handleScroll);
-    // Run once on mount to set initial section
-    handleScroll();
-
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
-  // GSAP Animations
-  useEffect(() => {
-    const tl = gsap.timeline();
-
-    tl.fromTo(navRef.current,
-      { y: -100, opacity: 0 },
-      { y: 0, opacity: 1, duration: 1, ease: 'power2.out' }
-    )
-      .fromTo(logoRef.current,
-        { opacity: 0, x: -14, scale: 0.94 },
-        { opacity: 1, x: 0, scale: 1, duration: 0.7, ease: 'power3.out' },
-        '-=0.5'
-      )
-      .fromTo(menuRef.current.children,
-        { y: -20, opacity: 0 },
-        { y: 0, opacity: 1, duration: 0.6, stagger: 0.1, ease: 'power2.out' },
-        '-=0.4'
-      );
-
-    const menuItems = menuRef.current.querySelectorAll('a');
-    menuItems.forEach(item => {
-      item.addEventListener('mouseenter', () => {
-        gsap.to(item, { y: -2, duration: 0.3, ease: 'power2.out' });
-      });
-      item.addEventListener('mouseleave', () => {
-        gsap.to(item, { y: 0, duration: 0.3, ease: 'power2.out' });
-      });
-    });
-  }, []);
 
   return (
     <nav
@@ -78,14 +23,10 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-12 lg:px-20">
         <div className="flex items-center justify-between h-14">
-
           <Logo ref={logoRef} />
-
           <DesktopMenu ref={menuRef} activeSection={activeSection} />
-
           <NavbarActions darkMode={darkMode} toggleDarkMode={toggleDarkMode} />
 
-          {/* Mobile Resume + menu button */}
           <div className="-mr-2 flex items-center gap-2 xl:hidden">
             <a
               href="/SIRATIM_MUSTAKIM_CHOWDHURY_Full Stack Developer.pdf"

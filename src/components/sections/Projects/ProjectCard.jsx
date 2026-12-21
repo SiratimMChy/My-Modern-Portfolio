@@ -2,25 +2,17 @@ import { motion } from 'framer-motion'
 import { useState } from 'react'
 import { Card, CardContent } from '../../ui/card'
 import { Badge } from '../../ui/badge'
-import { Button } from '../../ui/button'
 import ProjectTechTags from './ProjectTechTags'
 import SourceCodeModal from './SourceCodeModal'
+import ProjectCardActions from './ProjectCardActions'
 
 export default function ProjectCard({ project, onClick }) {
   const [showSourceModal, setShowSourceModal] = useState(false)
-  
+
   const handleCardKeyDown = (e) => {
     if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault()
       onClick(project)
-    }
-  }
-
-  const handleLinkKeyDown = (e) => {
-    if (e.key === 'Enter' || e.key === ' ') {
-      e.preventDefault()
-      e.stopPropagation()
-      e.currentTarget.click()
     }
   }
 
@@ -67,11 +59,9 @@ export default function ProjectCard({ project, onClick }) {
                 {project.category === 'Mobile' ? 'Android' : project.category}
               </Badge>
             </div>
-            <div
-              className="h-[2px] w-6 rounded-full mt-1.5"
-              style={{ background: project.color }}
-            />
+            <div className="h-[2px] w-6 rounded-full mt-1.5" style={{ background: project.color }} />
           </div>
+
           <p className="mb-2 sm:mb-4 text-xs leading-relaxed text-slate-600 dark:text-slate-300 line-clamp-2 sm:line-clamp-3">
             {project.shortDesc}
           </p>
@@ -98,102 +88,14 @@ export default function ProjectCard({ project, onClick }) {
           </div>
 
           <ProjectTechTags tech={project.tech} />
-
-          <div className="flex gap-2 mt-auto relative z-10">
-            {project.category !== 'Mobile' && (
-              <motion.div
-                className="flex-1"
-                initial={{ opacity: 0, x: -10 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.3, delay: 0.3 }}
-                whileHover={{ scale: 1.03 }}
-                whileTap={{ scale: 0.97 }}
-              >
-                <Button
-                  size="sm"
-                  className="w-full text-[10px] h-8 text-white border-0 rounded-lg bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 transition-all duration-300"
-                  asChild={!!project.liveLink}
-                  disabled={!project.liveLink}
-                >
-                  {project.liveLink ? (
-                    <a
-                      href={project.liveLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onClick={(e) => e.stopPropagation()}
-                      onKeyDown={handleLinkKeyDown}
-                    >
-                      <i className="mr-1 text-xs bx bx-link-external" /> {project.category === 'Backend' ? 'Live API' : 'Live Demo'}
-                    </a>
-                  ) : (
-                    <>
-                      <i className="mr-1 text-xs bx bx-link-external" /> {project.category === 'Backend' ? 'Live API' : 'Live Demo'}
-                    </>
-                  )}
-                </Button>
-              </motion.div>
-            )}
-            <motion.div
-              className={project.category === 'Mobile' ? 'w-full' : 'flex-1'}
-              initial={{ opacity: 0, x: 10 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.3, delay: project.category === 'Mobile' ? 0.3 : 0.35 }}
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.97 }}
-            >
-              <Button
-                size="sm"
-                variant="outline"
-                className="group/btn relative overflow-hidden hover:bg-transparent dark:hover:bg-transparent hover:text-foreground w-full text-[10px] h-8 rounded-lg"
-                asChild={!!(project.githubLink && project.githubLink !== '#')}
-                disabled={!project.githubLink || project.githubLink === '#'}
-              >
-                {project.githubLink && project.githubLink !== '#' ? (
-                  typeof project.githubLink === 'object' ? (
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.preventDefault()
-                        e.stopPropagation()
-                        setShowSourceModal(true)
-                      }}
-                      onKeyDown={handleLinkKeyDown}
-                    >
-                      <span className="absolute inset-0 translate-x-[-110%] group-hover/btn:translate-x-[110%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-[-20deg] pointer-events-none" />
-                      <i className="mr-1 text-xs bx bxl-github relative z-10" />
-                      <span className="relative z-10">Source Code</span>
-                    </button>
-                  ) : (
-                    <a
-                      href={project.githubLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onClick={(e) => e.stopPropagation()}
-                      onKeyDown={handleLinkKeyDown}
-                    >
-                      <span className="absolute inset-0 translate-x-[-110%] group-hover/btn:translate-x-[110%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-[-20deg] pointer-events-none" />
-                      <i className="mr-1 text-xs bx bxl-github relative z-10" />
-                      <span className="relative z-10">Source Code</span>
-                    </a>
-                  )
-                ) : (
-                  <>
-                    <i className="mr-1 text-xs bx bxl-github" /> Source Code
-                  </>
-                )}
-              </Button>
-            </motion.div>
-          </div>
+          <ProjectCardActions project={project} onShowSource={() => setShowSourceModal(true)} />
         </CardContent>
       </Card>
 
-      {/* A modal window that appears when you click 'Source Code', allowing you to access the GitHub repository links */}
-      <SourceCodeModal 
-        isOpen={showSourceModal} 
-        onClose={() => setShowSourceModal(false)} 
-        githubLink={project.githubLink} 
+      <SourceCodeModal
+        isOpen={showSourceModal}
+        onClose={() => setShowSourceModal(false)}
+        githubLink={project.githubLink}
       />
     </motion.div>
   )

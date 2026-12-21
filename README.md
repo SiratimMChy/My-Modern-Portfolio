@@ -43,6 +43,7 @@ This is my personal portfolio built with React, Vite, and Tailwind CSS. All sect
 ## Project Structure
 
 ```text
+api/                    # Vercel serverless functions (chat.js for Groq API proxy)
 public/                 # Favicons, resume PDF, profile image, robots.txt, sitemap.xml
 src/
 ├── components/
@@ -103,7 +104,7 @@ Requires **Node.js (v18+)**.
    | `VITE_EMAILJS_SERVICE_ID` | EmailJS Service ID for the contact form |
    | `VITE_EMAILJS_TEMPLATE_ID` | EmailJS Template ID for incoming messages |
    | `VITE_EMAILJS_PUBLIC_KEY` | EmailJS Public Key |
-   | `VITE_GROQ_API_KEY` | Groq API Key for the AI assistant |
+   | `GROQ_API_KEY` | Server-side Groq API Key for `/api/chat` |
 
 3. **Run locally:**
    ```bash
@@ -118,7 +119,7 @@ Requires **Node.js (v18+)**.
 - `npm run preview` - Preview production build locally
 - `npm run lint` - Run ESLint
 
-To deploy on **Vercel**, add the 4 environment variables above in your Vercel Project Settings, then run:
+To deploy on **Vercel**, add `GROQ_API_KEY` and the EmailJS variables above in your Vercel Project Settings, then run:
 ```bash
 vercel --prod
 ```
