@@ -70,8 +70,10 @@ export default function RecruiterBriefModal({ isOpen, onClose }) {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.94, y: 16 }}
             transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-            className="w-full max-w-2xl max-h-[86vh] flex flex-col rounded-xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden"
+            className="relative w-full max-w-2xl max-h-[86vh] flex flex-col rounded-xl bg-white/85 dark:bg-[#0b101b]/80 backdrop-blur-xl border border-white/60 dark:border-white/10 shadow-2xl overflow-hidden"
           >
+            <div className="pointer-events-none absolute -top-24 -left-24 w-64 h-64 rounded-full bg-sky-400/20 dark:bg-sky-500/15 blur-3xl" />
+            <div className="pointer-events-none absolute -bottom-24 -right-24 w-64 h-64 rounded-full bg-indigo-400/20 dark:bg-indigo-500/15 blur-3xl" />
             <RecruiterBriefHeader onClose={onClose} />
             <RecruiterBriefBody onViewProjects={handleViewProjects} />
             <RecruiterBriefActions copied={copied} onCopyEmail={handleCopyEmail} />
