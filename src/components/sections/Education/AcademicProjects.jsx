@@ -1,11 +1,18 @@
+'use client'
+
 import { motion } from 'framer-motion'
 import { Card } from '../../ui/card'
 import { PROJECTS } from '../../../data/educationData'
 
-const gradeStyle = g => {
-  if (g === 'A+') return { color: '#34d399', bg: 'rgba(52,211,153,0.1)',  border: 'rgba(52,211,153,0.25)' }
-  if (g === 'A')  return { color: '#38bdf8', bg: 'rgba(56,189,248,0.1)',  border: 'rgba(56,189,248,0.25)' }
-  return              { color: '#c084fc', bg: 'rgba(192,132,252,0.1)', border: 'rgba(192,132,252,0.25)' }
+const gradeClass = g => {
+  if (g === 'A+') return 'text-emerald-700 dark:text-[#34d399] bg-emerald-500/12 border-emerald-500/30'
+  if (g === 'A')  return 'text-sky-700 dark:text-[#38bdf8] bg-sky-500/12 border-sky-500/30'
+  return                 'text-purple-700 dark:text-[#c084fc] bg-purple-500/12 border-purple-500/30'
+}
+
+const ICON_CLASS = {
+  '#38bdf8': 'text-sky-600 dark:text-[#38bdf8]',
+  '#c084fc': 'text-purple-600 dark:text-[#c084fc]',
 }
 
 const stagger = {
@@ -26,7 +33,7 @@ export default function AcademicProjects() {
       viewport={{ once: true }}
       transition={{ duration: 0.6, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
     >
-      <Card className="rounded-xl p-6 bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 h-full">
+      <Card className="rounded-xl p-6 bg-white shadow-md shadow-slate-200/40 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 h-full">
         <div className="flex items-center gap-3 mb-5">
           <motion.div
             className="w-9 h-9 rounded-xl flex items-center justify-center"
@@ -36,7 +43,7 @@ export default function AcademicProjects() {
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: 0.25, type: 'spring', stiffness: 220 }}
           >
-            <i className="bx bxs-trophy text-lg" style={{ color: '#38bdf8' }} />
+            <i className="bx bxs-trophy text-lg text-sky-600 dark:text-[#38bdf8]" />
           </motion.div>
           <div>
             <h4 className="text-sm font-bold text-slate-800 dark:text-slate-200">Key Projects</h4>
@@ -53,7 +60,7 @@ export default function AcademicProjects() {
 
         <motion.div className="space-y-3" variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}>
           {PROJECTS.map((p, i) => {
-            const gs = gradeStyle(p.grade)
+            const gsClass = gradeClass(p.grade)
             return (
               <motion.div
                 key={i}
@@ -63,17 +70,16 @@ export default function AcademicProjects() {
               >
                 <motion.div
                   className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5"
-                  style={{ background: `${p.color}15` }}
+                  style={{ background: `${p.color}18` }}
                   whileHover={{ scale: 1.15, rotate: 8, transition: { duration: 0.2 } }}
                 >
-                  <i className={`bx ${p.icon} text-base`} style={{ color: p.color }} />
+                  <i className={`bx ${p.icon} text-base ${ICON_CLASS[p.color] || ''}`} style={ICON_CLASS[p.color] ? undefined : { color: p.color }} />
                 </motion.div>
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center justify-between gap-2 mb-1">
                     <p className="text-sm font-bold text-slate-800 dark:text-slate-200">{p.title}</p>
                     <span
-                      className="px-2 py-0.5 rounded-md text-[10px] font-bold"
-                      style={{ color: gs.color, background: gs.bg, border: `1px solid ${gs.border}` }}
+                      className={`px-2 py-0.5 rounded-md text-[10px] font-bold border ${gsClass}`}
                     >
                       {p.grade}
                     </span>

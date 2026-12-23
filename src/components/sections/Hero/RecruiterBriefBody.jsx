@@ -1,3 +1,5 @@
+'use client'
+
 import { ArrowRight, Layers } from 'lucide-react'
 import { BRIEF_CARDS, TOP_PROJECTS } from '../../../data/recruiterBriefData'
 

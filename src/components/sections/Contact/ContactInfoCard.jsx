@@ -1,9 +1,16 @@
+'use client'
+
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { Copy, Check } from 'lucide-react'
 import { Card } from '../../ui/card'
 import { CONTACT_INFO } from '../../../data/contactData'
 import ContactSocialLinks from './ContactSocialLinks'
+
+const INFO_ICON_CLASS = {
+  '#38bdf8': 'text-sky-600 dark:text-[#38bdf8]',
+  '#818cf8': 'text-indigo-600 dark:text-[#818cf8]',
+}
 
 export default function ContactInfoCard() {
   const [copied, setCopied] = useState(false)
@@ -19,7 +26,7 @@ export default function ContactInfoCard() {
   }
 
   return (
-    <Card className="rounded-xl bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 h-full flex flex-col overflow-hidden">
+    <Card className="rounded-xl bg-white shadow-md shadow-slate-200/40 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 h-full flex flex-col overflow-hidden">
       <div className="p-5 border-b border-slate-200 dark:border-slate-800">
         <div className="flex items-center gap-3 mb-3">
           <div
@@ -50,12 +57,12 @@ export default function ContactInfoCard() {
           >
             <div
               className="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0"
-              style={{ background: c.color + '15' }}
+              style={{ background: c.color + '1a' }}
             >
-              <i className={`bx ${c.icon} text-sm`} style={{ color: c.color }} />
+              <i className={`bx ${c.icon} text-sm ${INFO_ICON_CLASS[c.color] || ''}`} style={INFO_ICON_CLASS[c.color] ? undefined : { color: c.color }} />
             </div>
             <div className="flex-1 min-w-0">
-              <p className="text-[9px] font-bold tracking-[0.12em] uppercase text-slate-400 dark:text-slate-600">{c.label}</p>
+              <p className="text-[9px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">{c.label}</p>
               {c.href ? (
                 <a href={c.href} className="text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-sky-500 dark:hover:text-sky-400 transition-colors truncate block">
                   {c.value}

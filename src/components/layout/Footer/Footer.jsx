@@ -1,3 +1,5 @@
+'use client'
+
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Button } from '../../ui/button';
@@ -76,13 +78,18 @@ export default function Footer() {
         </motion.div>
 
         <motion.p
-          className="text-[11px] text-slate-400 dark:text-slate-600 font-medium text-center"
+          className="text-xs tracking-wide leading-relaxed text-slate-500 dark:text-slate-400 font-medium text-center px-10 sm:px-0 pt-1"
           initial={{ opacity: 0, y: 10 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.4 }}
         >
-          © {year} <span className="font-bold text-slate-600 dark:text-slate-400">Siratim Mustakim Chowdhury</span>. All rights reserved.
+          © {year}{' '}
+          <span className="font-semibold text-slate-700 dark:text-slate-300">
+            Siratim Mustakim Chowdhury
+          </span>
+          <span className="hidden sm:inline mx-1.5 text-slate-300 dark:text-slate-600">•</span>
+          <span className="block sm:inline mt-0.5 sm:mt-0">All rights reserved.</span>
         </motion.p>
 
       </div>

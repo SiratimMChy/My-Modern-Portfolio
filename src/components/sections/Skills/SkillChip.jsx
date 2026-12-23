@@ -1,3 +1,5 @@
+'use client'
+
 import { motion } from 'framer-motion'
 import { SiPostgresql, SiPostman } from 'react-icons/si'
 
@@ -20,16 +22,23 @@ const chipVariants = {
   },
 }
 
+const LIGHT_COLOR_MAP = {
+  '#d1d5db': 'text-slate-800 dark:text-[#d1d5db]',
+  '#ffffff': 'text-slate-800 dark:text-white',
+  '#a8b9cc': 'text-slate-600 dark:text-[#a8b9cc]',
+  '#f7df1e': 'text-amber-600 dark:text-[#f7df1e]',
+  '#ffca28': 'text-amber-600 dark:text-[#ffca28]',
+  '#61dafb': 'text-sky-600 dark:text-[#61dafb]',
+  '#a3e635': 'text-lime-700 dark:text-[#a3e635]',
+  '#38bdf8': 'text-sky-600 dark:text-[#38bdf8]',
+  '#f472b6': 'text-pink-600 dark:text-[#f472b6]',
+  '#818cf8': 'text-indigo-600 dark:text-[#818cf8]',
+}
+
 export default function SkillChip({ skill, catTitle, index }) {
-  let iconStyle = { color: skill.color }
-  let iconClass = ''
-  if (skill.color === '#d1d5db') {
-    iconStyle = {}
-    iconClass = 'text-slate-800 dark:text-[#d1d5db]'
-  } else if (skill.color === '#ffffff') {
-    iconStyle = {}
-    iconClass = 'text-slate-800 dark:text-white'
-  }
+  const mappedClass = LIGHT_COLOR_MAP[skill.color] || ''
+  const iconStyle = mappedClass ? {} : { color: skill.color }
+  const iconClass = mappedClass
   const isLightColor = Boolean(iconClass)
   const ReactIcon = skill.reactIcon ? REACT_SKILL_ICONS[skill.icon] : null
   const maskId = `m${catTitle.replace(/ /g, '')}${index}`

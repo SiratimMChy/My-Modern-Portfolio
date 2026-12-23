@@ -11,7 +11,7 @@ export default function RecruiterBriefHeader({ onClose }) {
         <h2
           id="recruiter-brief-title"
           className="text-lg sm:text-xl font-black text-slate-900 dark:text-white tracking-tight leading-tight"
-          style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+          style={{ fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif" }}
         >
           Siratim Mustakim Chowdhury
         </h2>

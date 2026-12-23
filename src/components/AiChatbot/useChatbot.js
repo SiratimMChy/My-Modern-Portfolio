@@ -1,3 +1,5 @@
+'use client'
+
 import { useState, useRef, useEffect } from 'react'
 
 const WELCOME_MESSAGE = {
@@ -7,9 +9,15 @@ const WELCOME_MESSAGE = {
 
 export function useChatbot(isOpen) {
   const [messages, setMessages] = useState(() => {
-    const saved = localStorage.getItem('chatbot_messages')
-    if (saved) {
-      try { return JSON.parse(saved) } catch (e) {}
+    if (typeof window === 'undefined') return [WELCOME_MESSAGE]
+    try {
+      const saved = window.localStorage.getItem('chatbot_messages')
+      if (saved) {
+        const parsed = JSON.parse(saved)
+        if (Array.isArray(parsed) && parsed.length > 0) return parsed
+      }
+    } catch {
+      // ignore invalid stored chat history
     }
     return [WELCOME_MESSAGE]
   })
@@ -18,7 +26,11 @@ export function useChatbot(isOpen) {
   const messagesEndRef = useRef(null)
 
   useEffect(() => {
-    localStorage.setItem('chatbot_messages', JSON.stringify(messages))
+    try {
+      window.localStorage.setItem('chatbot_messages', JSON.stringify(messages))
+    } catch {
+      // ignore storage quota errors
+    }
   }, [messages])
 
   useEffect(() => {

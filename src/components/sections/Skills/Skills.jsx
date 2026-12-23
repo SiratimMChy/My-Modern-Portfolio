@@ -1,3 +1,5 @@
+'use client'
+
 import { useRef } from 'react'
 import { motion } from 'framer-motion'
 import { ModernButton } from '../../ui/modern-button'
@@ -45,7 +47,7 @@ export default function Skills() {
           </span>
           <h2
             className="text-3xl sm:text-4xl font-black tracking-tight leading-[1.05] text-slate-900 dark:text-white"
-            style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+            style={{ fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif" }}
           >
             Skills &amp;{' '}
             <span className="bg-gradient-to-r from-sky-500 to-indigo-500 bg-clip-text text-transparent">

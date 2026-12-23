@@ -1,3 +1,5 @@
+'use client'
+
 import { motion } from 'framer-motion'
 import { SiNextdotjs, SiExpress, SiPostgresql } from 'react-icons/si'
 

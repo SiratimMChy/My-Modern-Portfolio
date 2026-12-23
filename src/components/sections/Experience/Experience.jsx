@@ -1,6 +1,13 @@
+'use client'
+
 import { motion } from 'framer-motion'
 import { EXP } from '../../../data/experienceData'
 import ExperienceCard from './ExperienceCard'
+
+const NODE_BG_CLASS = {
+  '#38bdf8': 'bg-sky-600 dark:bg-[#38bdf8]',
+  '#818cf8': 'bg-indigo-600 dark:bg-[#818cf8]',
+}
 
 export default function Experience() {
   return (
@@ -20,7 +27,7 @@ export default function Experience() {
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-sm border border-sky-400/25 dark:border-sky-500/20 bg-sky-50 dark:bg-sky-500/5 text-sky-600 dark:text-sky-400 text-[10px] font-bold tracking-[0.18em] uppercase mb-5">
             <i className="bx bx-briefcase text-sm" /> Professional Journey
           </span>
-          <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900 dark:text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+          <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900 dark:text-white" style={{ fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif" }}>
             Work{' '}
             <span className="bg-gradient-to-r from-sky-500 to-indigo-500 bg-clip-text text-transparent">
               Experience
@@ -47,8 +54,8 @@ export default function Experience() {
                 </div>
 
                 <div
-                  className="hidden md:flex absolute left-1/2 -translate-x-1/2 top-8 z-10 w-10 h-10 rounded-full items-center justify-center border-2 border-white dark:border-[#060810]"
-                  style={{ background: exp.color }}
+                  className={`hidden md:flex absolute left-1/2 -translate-x-1/2 top-8 z-10 w-10 h-10 rounded-full items-center justify-center border-2 border-white dark:border-[#060810] ${NODE_BG_CLASS[exp.color] || ''}`}
+                  style={NODE_BG_CLASS[exp.color] ? undefined : { background: exp.color }}
                 >
                   <i className={`bx ${exp.icon} text-white text-base`} />
                 </div>

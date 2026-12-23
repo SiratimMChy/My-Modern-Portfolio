@@ -1,11 +1,22 @@
+'use client'
+
 import { motion } from 'framer-motion'
 import { Card } from '../../ui/card'
 import { SUBJECTS } from '../../../data/educationData'
 
-const gradeStyle = g => {
-  if (g === 'A+') return { color: '#34d399', bg: 'rgba(52,211,153,0.1)',  border: 'rgba(52,211,153,0.25)' }
-  if (g === 'A')  return { color: '#38bdf8', bg: 'rgba(56,189,248,0.1)',  border: 'rgba(56,189,248,0.25)' }
-  return              { color: '#c084fc', bg: 'rgba(192,132,252,0.1)', border: 'rgba(192,132,252,0.25)' }
+const gradeClass = g => {
+  if (g === 'A+') return 'text-emerald-700 dark:text-[#34d399] bg-emerald-500/12 border-emerald-500/30'
+  if (g === 'A')  return 'text-sky-700 dark:text-[#38bdf8] bg-sky-500/12 border-sky-500/30'
+  return                 'text-purple-700 dark:text-[#c084fc] bg-purple-500/12 border-purple-500/30'
+}
+
+const ICON_CLASS = {
+  '#38bdf8': 'text-sky-600 dark:text-[#38bdf8]',
+  '#34d399': 'text-emerald-600 dark:text-[#34d399]',
+  '#818cf8': 'text-indigo-600 dark:text-[#818cf8]',
+  '#fb923c': 'text-orange-600 dark:text-[#fb923c]',
+  '#c084fc': 'text-purple-600 dark:text-[#c084fc]',
+  '#f472b6': 'text-pink-600 dark:text-[#f472b6]',
 }
 
 const stagger = {
@@ -26,7 +37,7 @@ export default function RelevantSubjects() {
       viewport={{ once: true }}
       transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
     >
-      <Card className="rounded-xl p-6 bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 h-full flex flex-col">
+      <Card className="rounded-xl p-6 bg-white shadow-md shadow-slate-200/40 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 h-full flex flex-col">
         <div className="flex items-center gap-3 mb-5">
           <motion.div
             className="w-9 h-9 rounded-xl flex items-center justify-center"
@@ -53,7 +64,7 @@ export default function RelevantSubjects() {
 
         <motion.div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5" variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}>
           {SUBJECTS.map((s, i) => {
-            const gs = gradeStyle(s.grade)
+            const gsClass = gradeClass(s.grade)
             return (
               <motion.div
                 key={i}
@@ -63,15 +74,14 @@ export default function RelevantSubjects() {
               >
                 <motion.div
                   className="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0"
-                  style={{ background: `${s.color}15` }}
+                  style={{ background: `${s.color}18` }}
                   whileHover={{ scale: 1.15, rotate: 8, transition: { duration: 0.2 } }}
                 >
-                  <i className={`bx ${s.icon} text-base`} style={{ color: s.color }} />
+                  <i className={`bx ${s.icon} text-base ${ICON_CLASS[s.color] || ''}`} style={ICON_CLASS[s.color] ? undefined : { color: s.color }} />
                 </motion.div>
                 <p className="flex-1 text-xs font-medium text-slate-700 dark:text-slate-300 min-w-0">{s.name}</p>
                 <motion.span
-                  className="text-[10px] font-black px-2 py-0.5 rounded-md flex-shrink-0"
-                  style={{ color: gs.color, background: gs.bg, border: `1px solid ${gs.border}` }}
+                  className={`text-[10px] font-black px-2 py-0.5 rounded-md flex-shrink-0 border ${gsClass}`}
                   whileHover={{ scale: 1.1 }}
                 >
                   {s.grade}

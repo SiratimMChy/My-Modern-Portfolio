@@ -1,3 +1,5 @@
+'use client'
+
 import { motion } from 'framer-motion'
 import AcademicProjects from './AcademicProjects'
 import RelevantSubjects from './RelevantSubjects'
@@ -34,7 +36,7 @@ export default function Education() {
 
           <motion.h2
             className="text-3xl sm:text-4xl font-black tracking-tight leading-[1.05] text-slate-900 dark:text-white"
-            style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+            style={{ fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif" }}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

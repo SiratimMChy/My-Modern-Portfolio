@@ -1,3 +1,5 @@
+'use client'
+
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import emailjs from '@emailjs/browser'
@@ -26,9 +28,9 @@ export default function ContactForm() {
       return
     }
 
-    const svcId = import.meta.env.VITE_EMAILJS_SERVICE_ID
-    const tplId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID
-    const pubKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY
+    const svcId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID
+    const tplId = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID
+    const pubKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY
 
     if (!svcId || !tplId || !pubKey || svcId === 'your_service_id_here') {
       setStatus({
@@ -50,7 +52,7 @@ export default function ContactForm() {
           message: form.message,
           reply_to: form.email,
         },
-        pubKey
+        { publicKey: pubKey }
       )
       setStatus({ type: 'success', msg: "Message sent! I'll get back to you within 24 hours." })
       setForm({ name: '', email: '', subject: '', message: '' })

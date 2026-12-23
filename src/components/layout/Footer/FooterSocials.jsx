@@ -1,3 +1,5 @@
+'use client'
+
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Button } from '../../ui/button';
@@ -30,7 +32,7 @@ export default function FooterSocials() {
           <Button
             variant="outline"
             size="icon"
-            className="w-11 h-11 rounded-lg group hover:bg-transparent dark:hover:bg-transparent transition-all duration-300 relative overflow-hidden"
+            className="w-11 h-11 rounded-lg border-slate-300 dark:border-slate-800 text-slate-700 dark:text-slate-300 group hover:bg-transparent dark:hover:bg-transparent transition-all duration-300 relative overflow-hidden"
             asChild
           >
             <a
@@ -43,7 +45,7 @@ export default function FooterSocials() {
               <i className={`bx ${s.icon} text-xl transition-all duration-300 relative z-10 ${
                 s.icon === 'bxl-linkedin' ? 'group-hover:text-[#0077b5]' :
                 s.icon === 'bxl-github' ? 'group-hover:text-slate-900 dark:group-hover:text-white' :
-                'group-hover:text-sky-500'
+                'group-hover:text-sky-600 dark:group-hover:text-sky-400'
               } group-hover:scale-110 group-hover:rotate-12`} />
             </a>
           </Button>

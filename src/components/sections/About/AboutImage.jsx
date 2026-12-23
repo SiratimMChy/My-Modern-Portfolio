@@ -1,10 +1,12 @@
+'use client'
+
 import { motion } from 'framer-motion'
 
 const HIGHLIGHTS = [
-  { icon: 'bx-code-alt', label: 'Full Stack', desc: 'MERN & Next.js', color: '#38bdf8' },
-  { icon: 'bx-shield-alt-2', label: 'Backend & APIs', desc: 'PostgreSQL & JWT', color: '#818cf8' },
-  { icon: 'bx-check-shield', label: 'SQA Enthusiast', desc: 'Learning Software QA', color: '#a3e635' },
-  { icon: 'bx-devices', label: 'Responsive', desc: 'UI/UX Design', color: '#f472b6' },
+  { icon: 'bx-code-alt', label: 'Full Stack', desc: 'MERN & Next.js', iconClass: 'text-sky-600 dark:text-[#38bdf8]', bgClass: 'bg-sky-500/15 dark:bg-[#38bdf8]/12' },
+  { icon: 'bx-shield-alt-2', label: 'Backend & APIs', desc: 'PostgreSQL & JWT', iconClass: 'text-indigo-600 dark:text-[#818cf8]', bgClass: 'bg-indigo-500/15 dark:bg-[#818cf8]/12' },
+  { icon: 'bx-check-shield', label: 'SQA Enthusiast', desc: 'Learning Software QA', iconClass: 'text-lime-700 dark:text-[#a3e635]', bgClass: 'bg-lime-500/15 dark:bg-[#a3e635]/12' },
+  { icon: 'bx-devices', label: 'Responsive', desc: 'UI/UX Design', iconClass: 'text-pink-600 dark:text-[#f472b6]', bgClass: 'bg-pink-500/15 dark:bg-[#f472b6]/12' },
 ]
 
 export default function AboutImage() {
@@ -25,18 +27,18 @@ export default function AboutImage() {
         </div>
 
         <motion.div
-          className="absolute -bottom-4 -right-4 px-4 py-3 rounded-xl shadow-xl shadow-slate-200/60 dark:shadow-xl bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
+          className="absolute -bottom-4 -right-4 px-4 py-3 rounded-xl shadow-md shadow-slate-300/30 dark:shadow-black/20 bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
           initial={{ opacity: 0, scale: 0.8 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ delay: 0.5 }}
         >
-          <p className="text-2xl font-black text-slate-900 dark:text-white leading-none">CS</p>
-          <p className="text-[9px] text-slate-400 font-semibold tracking-widest uppercase mt-0.5">Graduate</p>
+          <p className="text-2xl font-black text-[#a3e635] leading-none">CS</p>
+          <p className="text-[9px] text-slate-500 dark:text-slate-400 font-semibold tracking-widest uppercase mt-0.5">Graduate</p>
         </motion.div>
 
         <motion.div
-          className="absolute -top-4 -left-4 w-12 h-12 rounded-xl flex items-center justify-center shadow-xl"
+          className="absolute -top-4 -left-4 w-12 h-12 rounded-xl flex items-center justify-center shadow-md shadow-sky-500/20"
           style={{ background: 'linear-gradient(135deg,#0ea5e9,#6366f1)' }}
           initial={{ opacity: 0, scale: 0.8 }}
           whileInView={{ opacity: 1, scale: 1 }}
@@ -51,18 +53,18 @@ export default function AboutImage() {
           {HIGHLIGHTS.slice(0, 2).map((h, i) => (
             <motion.div
               key={h.label}
-              className="flex items-center gap-3 px-4 py-3 rounded-xl shadow-lg shadow-slate-200/60 dark:shadow-lg w-44 bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
+              className="flex items-center gap-3 px-4 py-3 rounded-xl shadow-md shadow-slate-300/30 dark:shadow-black/20 w-44 bg-white dark:bg-[#0d1117] border border-slate-200 dark:border-slate-800"
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.4 + i * 0.1 }}
             >
-              <div className="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0" style={{ background: `${h.color}18` }}>
-                <i className={`bx ${h.icon} text-base`} style={{ color: h.color }} />
+              <div className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${h.bgClass}`}>
+                <i className={`bx ${h.icon} text-base ${h.iconClass}`} />
               </div>
               <div>
                 <p className="text-xs font-bold text-slate-800 dark:text-slate-200 leading-none">{h.label}</p>
-                <p className="text-[9px] text-slate-400 mt-0.5">{h.desc}</p>
+                <p className="text-[9px] text-slate-500 dark:text-slate-400 mt-0.5">{h.desc}</p>
               </div>
             </motion.div>
           ))}

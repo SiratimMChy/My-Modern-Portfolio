@@ -1,3 +1,5 @@
+'use client'
+
 import React, { useRef, useState } from 'react';
 import { Menu, X, FileText } from 'lucide-react';
 import Logo from './Logo';

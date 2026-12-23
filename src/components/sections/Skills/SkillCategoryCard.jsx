@@ -1,3 +1,5 @@
+'use client'
+
 import { motion } from 'framer-motion'
 import { Card, CardHeader, CardTitle, CardContent } from '../../ui/card'
 import { Badge } from '../../ui/badge'
@@ -20,7 +22,16 @@ const containerVariants = {
   },
 }
 
+const CAT_TEXT_CLASS = {
+  '#38bdf8': 'text-sky-600 dark:text-[#38bdf8]',
+  '#34d399': 'text-emerald-600 dark:text-[#34d399]',
+  '#818cf8': 'text-indigo-600 dark:text-[#818cf8]',
+  '#fb923c': 'text-orange-600 dark:text-[#fb923c]',
+  '#a3e635': 'text-lime-700 dark:text-[#a3e635]',
+}
+
 export default function SkillCategoryCard({ cat }) {
+  const textClass = CAT_TEXT_CLASS[cat.color] || ''
   return (
     <motion.div
       className={`group skill-card ${cat.fullWidth ? 'md:col-span-2' : ''}`}
@@ -41,7 +52,7 @@ export default function SkillCategoryCard({ cat }) {
               style={{ borderColor: cat.color, background: `${cat.color}15` }}
               data-color={cat.color}
             >
-              <i className={`bx ${cat.icon} text-lg`} style={{ color: cat.color }} />
+              <i className={`bx ${cat.icon} text-lg ${textClass}`} style={textClass ? undefined : { color: cat.color }} />
             </Badge>
           </div>
           <div className="flex-1 min-w-0">
@@ -57,8 +68,8 @@ export default function SkillCategoryCard({ cat }) {
             />
           </div>
           <motion.span
-            className="text-[10px] font-bold px-2 py-0.5 rounded-md flex-shrink-0"
-            style={{ color: cat.color, background: `${cat.color}12` }}
+            className={`text-[10px] font-bold px-2 py-0.5 rounded-md flex-shrink-0 ${textClass}`}
+            style={{ ...(textClass ? {} : { color: cat.color }), background: `${cat.color}18` }}
             initial={{ scale: 0 }}
             whileInView={{ scale: 1 }}
             transition={{ duration: 0.4, delay: 0.3 }}

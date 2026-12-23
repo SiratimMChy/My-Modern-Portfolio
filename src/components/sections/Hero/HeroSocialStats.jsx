@@ -1,3 +1,5 @@
+'use client'
+
 import { motion } from 'framer-motion'
 import { Button } from '../../ui/button'
 
@@ -25,12 +27,12 @@ export default function HeroSocialStats() {
             whileHover={{ scale: 1.1, y: -2 }}
             whileTap={{ scale: 0.95 }}
           >
-            <Button variant="outline" size="icon" className="w-11 h-11 rounded-lg group hover:bg-transparent dark:hover:bg-transparent transition-all duration-300 hover:shadow-sm" asChild>
+            <Button variant="outline" size="icon" className="w-11 h-11 rounded-lg border-slate-300 dark:border-slate-800 text-slate-700 dark:text-slate-300 group hover:bg-transparent dark:hover:bg-transparent transition-all duration-300 hover:shadow-sm" asChild>
               <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}>
                 <i className={`bx ${s.icon} text-xl transition-all duration-300 ${
                   s.icon === 'bxl-linkedin' ? 'group-hover:text-[#0077b5]' :
                   s.icon === 'bxl-github' ? 'group-hover:text-slate-900 dark:group-hover:text-white' :
-                  'group-hover:text-sky-500'
+                  'group-hover:text-sky-600 dark:group-hover:text-sky-400'
                 } group-hover:scale-110 group-hover:rotate-12`} />
               </a>
             </Button>
@@ -38,15 +40,15 @@ export default function HeroSocialStats() {
         ))}
       </div>
 
-      <span className="hidden sm:block w-px h-7 bg-slate-200 dark:bg-slate-800" />
+      <span className="hidden sm:block w-px h-7 bg-slate-300 dark:bg-slate-800" />
 
       <div className="flex items-center gap-5">
         {[['5+', 'Projects'], ['10+', 'Technologies']].map(([v, l], i) => (
           <div key={l} className="flex items-center gap-5">
-            {i > 0 && <span className="w-px h-5 bg-slate-200 dark:bg-slate-800" />}
+            {i > 0 && <span className="w-px h-5 bg-slate-300 dark:bg-slate-800" />}
             <div>
               <p className="text-lg font-black leading-none text-slate-900 dark:text-white">{v}</p>
-              <p className="text-[10px] mt-0.5 font-medium tracking-wide text-slate-400 dark:text-slate-600">{l}</p>
+              <p className="text-[10px] mt-0.5 font-medium tracking-wide text-slate-500 dark:text-slate-400">{l}</p>
             </div>
           </div>
         ))}

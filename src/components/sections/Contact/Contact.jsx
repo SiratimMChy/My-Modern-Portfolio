@@ -1,3 +1,5 @@
+'use client'
+
 import { motion } from 'framer-motion'
 import { Card } from '../../ui/card'
 import ContactForm from './ContactForm'
@@ -31,7 +33,7 @@ export default function Contact() {
           </motion.span>
           <motion.h2
             className="text-3xl sm:text-4xl font-black tracking-tight leading-[1.05] text-slate-900 dark:text-white"
-            style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+            style={{ fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif" }}
             initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.15 }}
           >
@@ -55,7 +57,7 @@ export default function Contact() {
           </motion.div>
 
           <motion.div className="h-full" {...fade(0.2)}>
-            <Card className="rounded-xl p-6 sm:p-8 bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 h-full">
+            <Card className="rounded-xl p-6 sm:p-8 bg-white shadow-md shadow-slate-200/40 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 h-full">
               <p className="text-sm font-black text-slate-900 dark:text-white mb-1">Send a Message</p>
               <div className="h-[2px] w-6 rounded-full mb-6" style={{ background: '#818cf8' }} />
               <ContactForm />

@@ -1,3 +1,5 @@
+'use client'
+
 import { motion } from 'framer-motion'
 import { Card } from '../../ui/card'
 import { EDUCATION } from '../../../data/educationData'
@@ -12,7 +14,7 @@ export default function EducationDegreeCard() {
       transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
       whileHover={{ y: -2, transition: { duration: 0.2 } }}
     >
-      <Card className="rounded-xl p-6 sm:p-8 bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 group-hover:border-indigo-400/40 transition-colors">
+      <Card className="rounded-xl p-6 sm:p-8 bg-white shadow-md shadow-slate-200/40 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 group-hover:border-indigo-400/40 transition-colors">
         <div className="flex flex-col sm:flex-row sm:items-center gap-5">
           <motion.div
             className="w-14 h-14 rounded-xl flex items-center justify-center flex-shrink-0"

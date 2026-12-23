@@ -1,3 +1,5 @@
+'use client'
+
 import { motion } from 'framer-motion'
 import { useState } from 'react'
 import { Card, CardContent } from '../../ui/card'
@@ -22,7 +24,7 @@ export default function ProjectCard({ project, onClick }) {
       className="w-full flex flex-1 group/card"
       whileHover={{ y: -4, transition: { duration: 0.2 } }}
     >
-      <Card className="group w-full flex-1 relative rounded-xl overflow-hidden bg-white shadow-xl shadow-slate-200/60 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 flex flex-col transition-colors hover:border-slate-300 dark:hover:border-slate-700">
+      <Card className="group w-full flex-1 relative rounded-xl overflow-hidden bg-white shadow-md shadow-slate-200/40 dark:shadow-none dark:bg-white/[0.03] border border-slate-200 dark:border-slate-800 flex flex-col transition-colors hover:border-slate-300 dark:hover:border-slate-700">
         <div className="relative flex-shrink-0 overflow-hidden h-36 sm:h-52 w-full bg-[#EBE8E0] dark:bg-slate-900">
           <img
             src={project.image}

@@ -1,3 +1,5 @@
+'use client'
+
 import { useEffect } from 'react'
 import { motion, useMotionValue, useSpring } from 'framer-motion'
 import HeroFloatingBadges from './HeroFloatingBadges'
@@ -40,7 +42,7 @@ export default function HeroImage() {
           <img
             src="/profile-image.jpg"
             alt="Siratim Mustakim Chowdhury"
-            fetchpriority="high"
+            fetchPriority="high"
             decoding="async"
             className="w-full aspect-[3/4] object-cover"
             style={{ objectPosition: '50% 10%' }}

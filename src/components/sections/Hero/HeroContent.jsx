@@ -1,3 +1,5 @@
+'use client'
+
 import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import { Zap } from 'lucide-react'
@@ -30,7 +32,7 @@ export default function HeroContent() {
           <p className="text-slate-600 dark:text-slate-300 text-xs sm:text-sm font-bold tracking-widest uppercase mb-2">
             Hello, I'm
           </p>
-          <h1 className="font-black leading-[0.95] tracking-tighter" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+          <h1 className="font-black leading-[0.95] tracking-tighter" style={{ fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif" }}>
             <span className="block text-[clamp(2.4rem,5.5vw,4rem)] text-slate-900 dark:text-white">
               Siratim Mustakim
             </span>
