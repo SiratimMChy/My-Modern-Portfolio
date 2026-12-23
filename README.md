@@ -5,8 +5,8 @@
 ![Next.js](https://img.shields.io/badge/Next.js-16.5-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-19.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.3-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-12.24-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-3.15.0-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-15.0-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-3.15-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
 
 **Personal developer portfolio showcasing full-stack projects, engineering experience, and QA testing work.**
 
@@ -36,23 +36,24 @@ This is my personal portfolio built with Next.js (App Router), React 19, and Tai
 | Category | Technologies |
 |---|---|
 | **Core** | Next.js 16 (App Router), React 19, Tailwind CSS v4 |
-| **Animation & Carousel** | Framer Motion 12, GSAP 3.15, Swiper 12, Lenis |
+| **Animation & Carousel** | Framer Motion 15, GSAP 3.15, Swiper 14, Lenis |
 | **AI & Integrations** | Groq SDK (`groq-sdk`), React Markdown, EmailJS (`@emailjs/browser`) |
 | **UI & Icons** | Radix UI Slot, `class-variance-authority`, Lucide React, React Icons, Boxicons |
 
 ## Project Structure
 
 ```text
+next.config.mjs         # Next.js configuration (Turbopack root, image remotePatterns)
 public/                 # Favicons, resume PDF, profile image, robots.txt, sitemap.xml
 src/
 ├── app/
 │   ├── api/chat/       # Next.js Route Handler for Groq AI proxy
 │   ├── globals.css     # Tailwind v4 imports and custom styles
-│   ├── layout.jsx      # Root layout and metadata
+│   ├── layout.jsx      # Root layout, metadata, and JSON-LD schema
 │   └── page.jsx        # Home page entry point
 ├── components/
-│   ├── AiChatbot/      # Groq AI assistant widget
-│   ├── layout/         # Navbar, MobileMenu, Footer, BrandLogo
+│   ├── AiChatbot/      # Groq AI assistant widget & useChatbot hook
+│   ├── layout/         # Navbar, MobileMenu, Footer
 │   ├── sections/       # Lazy-loaded page sections (Hero, About, Skills, Education, Experience, Certifications, Projects, Contact)
 │   ├── ui/             # Reusable UI primitives (button, card, badge, BrandLogo, particles)
 │   └── PortfolioApp.jsx # Client root shell, theme state, Lenis & GSAP setup
@@ -64,7 +65,8 @@ src/
 
 ```mermaid
 flowchart TD
-    App["PortfolioApp.jsx (Root & Theme)"] --> Layout["Layout (Navbar, Footer)"]
+    Next["Next.js App Router (layout.jsx, page.jsx)"] --> App["PortfolioApp.jsx (Client Shell & Theme)"]
+    App --> Layout["Layout (Navbar, Footer)"]
     App --> Motion["Lenis Scroll & GSAP ScrollTrigger"]
     App --> Sections["Lazy-Loaded Sections"]
     App --> Chat["AiChatbot"]
@@ -78,12 +80,12 @@ flowchart TD
     Data --> Projects
     Data --> Contact
 
-    Lib["src/lib/ (techConfig, chatbotPrompt, utils)"] --> Projects
+    Lib["src/lib/ (techConfig, chatbotPrompt, groqChat, utils)"] --> Projects
     Lib --> Core
     Lib --> Chat
     UI["src/components/ui/ (Primitives)"] --> Sections
 
-    Chat -.-> Api["/api/chat (Serverless Proxy)"] -.-> Groq["Groq API (openai/gpt-oss-120b)"]
+    Chat -.-> Api["/api/chat (Route Handler + groqChat.js)"] -.-> Groq["Groq API (openai/gpt-oss-120b)"]
     Contact -.-> EmailJS["EmailJS"]
 ```
 
@@ -103,16 +105,16 @@ Requires **Node.js (v18+)**.
 
    | Variable | Description |
    |---|---|
-   | `VITE_EMAILJS_SERVICE_ID` | EmailJS Service ID for the contact form |
-   | `VITE_EMAILJS_TEMPLATE_ID` | EmailJS Template ID for incoming messages |
-   | `VITE_EMAILJS_PUBLIC_KEY` | EmailJS Public Key |
+   | `NEXT_PUBLIC_EMAILJS_SERVICE_ID` | EmailJS Service ID for the contact form |
+   | `NEXT_PUBLIC_EMAILJS_TEMPLATE_ID` | EmailJS Template ID for incoming messages |
+   | `NEXT_PUBLIC_EMAILJS_PUBLIC_KEY` | EmailJS Public Key |
    | `GROQ_API_KEY` | Server-side Groq API Key for `/api/chat` |
 
 3. **Run locally:**
    ```bash
    npm run dev
    ```
-   Open `http://localhost:5173`.
+   Open `http://localhost:3000`.
 
 ## Scripts & Deployment
 
