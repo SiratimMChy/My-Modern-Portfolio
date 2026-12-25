@@ -2,7 +2,6 @@
 
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import emailjs from '@emailjs/browser'
 import ContactFormFields from './ContactFormFields'
 
 export default function ContactForm() {
@@ -28,36 +27,26 @@ export default function ContactForm() {
       return
     }
 
-    const svcId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID
-    const tplId = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID
-    const pubKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY
-
-    if (!svcId || !tplId || !pubKey || svcId === 'your_service_id_here') {
-      setStatus({
-        type: 'error',
-        msg: 'Contact form not configured. Email me directly at chysiratimmustakim@gmail.com',
-      })
-      setLoading(false)
-      return
-    }
-
     try {
-      await emailjs.send(
-        svcId,
-        tplId,
-        {
-          from_name: form.name,
-          from_email: form.email,
-          subject: form.subject || 'New Contact Form Message',
-          message: form.message,
-          reply_to: form.email,
-        },
-        { publicKey: pubKey }
-      )
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(form),
+      })
+      const data = await response.json().catch(() => ({}))
+
+      if (!response.ok) {
+        setStatus({
+          type: 'error',
+          msg: data.error || 'Failed to send. Please email me directly at chysiratimmustakim@gmail.com',
+        })
+        return
+      }
+
       setStatus({ type: 'success', msg: "Message sent! I'll get back to you within 24 hours." })
       setForm({ name: '', email: '', subject: '', message: '' })
     } catch (error) {
-      console.error('EmailJS Error:', error)
+      console.error('Contact Request Error:', error)
       setStatus({
         type: 'error',
         msg: 'Failed to send. Please email me directly at chysiratimmustakim@gmail.com',

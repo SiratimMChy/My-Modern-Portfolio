@@ -29,7 +29,7 @@ This is my personal portfolio built with Next.js (App Router), React 19, and Tai
 - **AI Assistant (`AiChatbot`):** Powered by a serverless `/api/chat` proxy using `groq-sdk` (`openai/gpt-oss-120b`), 4 starter questions, markdown rendering, and `localStorage` chat history.
 - **Project Showcase:** Category-filtered `Swiper` carousel (`All`, `Web`, `Backend`, `Mobile`) with project detail modals and multi-repo source links.
 - **Theme, Motion & Performance:** Light/Dark mode toggle, `Lenis` smooth scrolling, `GSAP` ScrollTrigger and `Framer Motion` transitions, lazy-loaded sections, and Next.js App Router optimization.
-- **Contact & SEO:** `EmailJS` contact form with one-click email copy, Open Graph / Twitter metadata, `Person` JSON-LD schema, `robots.txt`, and `sitemap.xml`.
+- **Contact & SEO:** Server-side `/api/contact` EmailJS proxy with one-click email copy, Open Graph / Twitter metadata, `Person` JSON-LD schema, `robots.txt`, and `sitemap.xml`.
 
 ## Tech Stack
 
@@ -37,7 +37,7 @@ This is my personal portfolio built with Next.js (App Router), React 19, and Tai
 |---|---|
 | **Core** | Next.js 16 (App Router), React 19, Tailwind CSS v4 |
 | **Animation & Carousel** | Framer Motion 15, GSAP 3.15, Swiper 14, Lenis |
-| **AI & Integrations** | Groq SDK (`groq-sdk`), React Markdown, EmailJS (`@emailjs/browser`) |
+| **AI & Integrations** | Groq SDK (`groq-sdk`), React Markdown, EmailJS REST API |
 | **UI & Icons** | Radix UI Slot, `class-variance-authority`, Lucide React, React Icons, Boxicons |
 
 ## Project Structure
@@ -47,7 +47,7 @@ next.config.mjs         # Next.js configuration (Turbopack root, image remotePat
 public/                 # Favicons, resume PDF, profile image, robots.txt, sitemap.xml
 src/
 ├── app/
-│   ├── api/chat/       # Next.js Route Handler for Groq AI proxy
+│   ├── api/            # Next.js Route Handlers (/api/chat, /api/contact)
 │   ├── globals.css     # Tailwind v4 imports and custom styles
 │   ├── layout.jsx      # Root layout, metadata, and JSON-LD schema
 │   └── page.jsx        # Home page entry point
@@ -86,7 +86,7 @@ flowchart TD
     UI["src/components/ui/ (Primitives)"] --> Sections
 
     Chat -.-> Api["/api/chat (Route Handler + groqChat.js)"] -.-> Groq["Groq API (openai/gpt-oss-120b)"]
-    Contact -.-> EmailJS["EmailJS"]
+    Contact -.-> ContactApi["/api/contact (Route Handler)"] -.-> EmailJS["EmailJS REST API"]
 ```
 
 ## Getting Started
@@ -105,9 +105,10 @@ Requires **Node.js (v18+)**.
 
    | Variable | Description |
    |---|---|
-   | `NEXT_PUBLIC_EMAILJS_SERVICE_ID` | EmailJS Service ID for the contact form |
-   | `NEXT_PUBLIC_EMAILJS_TEMPLATE_ID` | EmailJS Template ID for incoming messages |
-   | `NEXT_PUBLIC_EMAILJS_PUBLIC_KEY` | EmailJS Public Key |
+   | `EMAILJS_SERVICE_ID` | Server-side EmailJS Service ID for `/api/contact` |
+   | `EMAILJS_TEMPLATE_ID` | Server-side EmailJS Template ID for incoming messages |
+   | `EMAILJS_PUBLIC_KEY` | Server-side EmailJS Public Key |
+   | `EMAILJS_PRIVATE_KEY` | Optional EmailJS Private Key (`accessToken`) for server calls |
    | `GROQ_API_KEY` | Server-side Groq API Key for `/api/chat` |
 
 3. **Run locally:**
